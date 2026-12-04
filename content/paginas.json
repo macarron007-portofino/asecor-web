@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "slug": "prueba20261204",
+    "titulo": "Esto es una prueba",
+    "resumen": "Hacemos un resumen",
+    "texto": "Escribo como un loco lo que se me ocurra.",
+    "imagen": "/assets/uploads/ilustracion-corazon-prueba.png",
+    "publicada": true
+  }
+]
