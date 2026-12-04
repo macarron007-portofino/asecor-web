@@ -2,8 +2,8 @@
   {
     "slug": "prueba20261204",
     "titulo": "Esto es una prueba",
-    "resumen": "Hacemos un resumen",
-    "texto": "Escribo como un loco lo que se me ocurra.",
+    "resumen": "Hacemos un resumen\n",
+    "texto": "Escribo como un loco lo que se me ocurra. (Para añadir una imagen escribir \"/\" y seleccionar imagen, luego la imagen subida con anterioridad)\n\n![](/assets/uploads/ilustracion-corazon-prueba.png)",
     "imagen": "/assets/uploads/ilustracion-corazon-prueba.png",
     "publicada": true
   }
