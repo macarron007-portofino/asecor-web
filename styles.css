@@ -101,3 +101,9 @@ footer .fine{font-size:14px}
  .nav .submenu-toggle{min-width:44px;min-height:44px}
  .nav .submenu-panel{margin-left:12px;border:0;border-left:2px solid var(--line);padding:0 0 0 10px}
 }
+
+/* Cabecera de sección compacta, sin repetir la identificación institucional. */
+.hero{padding:20px 0 22px}
+.hero h1{margin:5px 0 0}
+.hero-sub{margin:6px 0 0}
+@media(max-width:760px){.hero{padding:16px 0 18px}}
