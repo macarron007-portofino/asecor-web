@@ -31,3 +31,6 @@ Pruebas unitarias: `node tests/cms.test.cjs` (sin dependencias). Las pruebas usa
 - `content/descargas.json`: documentos PDF públicos.
 - `content/ajustes.json`: identificación general de la asociación.
 Las listas comienzan vacías, sin inventar contenido institucional. Las páginas originales y sus campos se conservan.
+
+## Menú jerárquico
+En Pages CMS, Menú y submenús: identificador único, título, destino (archivo HTML original o slug de página adicional), padre (vacío = principal), orden y visibilidad. El enlace abre la página y la flecha despliega hijos. No existe límite de niveles predeterminado. Contacto es fijo al final; las páginas adicionales sin configuración explícita se añaden antes de Contacto. Los ciclos y padres inexistentes se corrigen a nivel principal. Ocultar una entrada oculta sus descendientes, no protege el contenido público.

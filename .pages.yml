@@ -301,3 +301,39 @@ content:
       - name: descripcion
         label: Nombre completo
         type: string
+
+  - name: menu
+    label: "Menú y submenús"
+    type: file
+    path: content/menu.json
+    format: json
+    list: true
+    fields:
+      - name: id
+        label: Identificador único
+        type: string
+        required: true
+        description: "Usa letras minúsculas, números y guiones. No cambies el identificador sin actualizar los hijos."
+        pattern:
+          regex: '^[a-z0-9]+(-[a-z0-9]+)*$'
+          message: 'Utiliza solo minúsculas, números y guiones.'
+      - name: titulo
+        label: Texto del menú
+        type: string
+        required: true
+      - name: destino
+        label: Página de destino
+        type: string
+        required: true
+        description: "Para páginas originales usa su archivo HTML (asociacion.html, historia.html, etc.). Para páginas adicionales usa su identificador (slug), sin .html."
+      - name: padre
+        label: Identificador del menú padre
+        type: string
+        description: "Déjalo vacío para un menú principal. Escribe el identificador de otro menú para crear un submenú, a cualquier profundidad."
+      - name: orden
+        label: Orden entre opciones del mismo nivel
+        type: number
+      - name: visible
+        label: Visible en el menú
+        type: boolean
+        description: "Al ocultar una opción, también se ocultan sus hijos. Contacto permanece siempre al final."

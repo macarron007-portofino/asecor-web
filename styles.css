@@ -79,3 +79,25 @@ footer .fine{font-size:14px}
 /* Caligrafía original facilitada por ASECOR; solo en la cabecera. */
 .identity .asecor-wordmark{display:block;width:132px;max-width:100%;height:auto}
 @media(max-width:760px){.identity .asecor-wordmark{width:112px}}
+
+/* Menú jerárquico: enlace propio y botón de despliegue independientes. */
+.nav .menu-item{min-width:0;position:relative}
+.nav .menu-line{display:flex;align-items:center;gap:4px}
+.nav .submenu-toggle{flex:none;display:inline-flex;align-items:center;justify-content:center;min-width:32px;min-height:36px;border:0;background:transparent;color:var(--red);font:inherit;cursor:pointer;border-radius:4px}
+.nav .submenu-toggle:hover{background:var(--soft)}
+.nav .submenu-toggle[aria-expanded="true"]{transform:rotate(180deg)}
+.nav .submenu-panel[hidden]{display:none!important}
+.nav .submenu-panel{padding:6px;background:white;border:1px solid var(--line);border-radius:6px}
+.nav .submenu-panel .menu-line{justify-content:space-between}
+.nav .submenu-panel a{white-space:normal;overflow-wrap:anywhere;min-width:0;flex:1 1 auto;padding:8px}
+.nav .submenu-panel .submenu-panel{margin-left:12px;border:0;border-left:2px solid var(--line);border-radius:0;padding:0 0 0 6px}
+@media(min-width:761px){
+ .nav.hierarchical-nav>.menu-item{flex:0 0 auto;max-width:100%}
+ .nav.hierarchical-nav>.menu-item>.submenu-panel{position:absolute;top:100%;left:0;z-index:20;width:max-content;min-width:240px;max-width:min(340px,calc(100vw - 24px));box-shadow:0 5px 16px #0002;max-height:65vh;overflow-y:auto}
+}
+@media(max-width:760px){
+ .nav.hierarchical-nav>.menu-item{width:100%}
+ .nav .menu-line>a{flex:1 1 auto}
+ .nav .submenu-toggle{min-width:44px;min-height:44px}
+ .nav .submenu-panel{margin-left:12px;border:0;border-left:2px solid var(--line);padding:0 0 0 10px}
+}
