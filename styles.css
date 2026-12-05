@@ -60,3 +60,18 @@ footer .fine{font-size:14px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 .actualidad-item{padding:18px 0;border-bottom:1px solid var(--line)}.actualidad-item h3{margin:0 0 4px}.actualidad-item time{display:block;color:#655b5f;font-size:14px;margin-bottom:12px}
+
+/* Ancho completo y menú adaptable por filas. */
+.container{width:100%;max-width:none;margin-inline:0;padding-inline:clamp(16px,2vw,40px)}
+.content{max-width:none}
+.content p,.content li{max-width:none}
+.hero h1{max-width:none}
+@media(min-width:761px){
+ .nav{justify-content:center;align-items:center;flex-wrap:wrap;gap:4px clamp(12px,1.2vw,20px)}
+ .nav a{flex:0 0 auto;white-space:nowrap;max-width:100%}
+}
+@media(max-width:760px){
+ .container{padding-inline:20px}
+ .nav{align-items:stretch;justify-content:flex-start}
+ .nav a{white-space:normal;overflow-wrap:anywhere}
+}

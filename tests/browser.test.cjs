@@ -16,5 +16,12 @@ const server=http.createServer((req,res)=>{
  await page.goto(base+'pagina.html?id=no-existe');await page.waitForFunction(()=>document.querySelector('#titulo').textContent==='Página no disponible');assert.deepEqual(errors,[]);
  await page.goto(base+'actualidad.html');await page.waitForSelector('#actualidad h2');assert.equal(await page.locator('#actualidad h2').count(),3);assert.equal(await page.locator('#actualidad').textContent().then(s=>s.includes('No hay publicaciones')),true);
  await page.setViewportSize({width:1280,height:900});await page.goto(base+'index.html');await page.waitForSelector('.cms-content');assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
+ 
+ for(const width of [850,1024,1920]){
+  await page.setViewportSize({width,height:900});await page.goto(base+'index.html');await page.waitForSelector('#nav a[href*="prueba20261204"]',{state:'attached'});
+  const layout=await page.evaluate(()=>{const nav=document.querySelector('#nav'),r=nav.getBoundingClientRect(),rows=[];for(const a of nav.querySelectorAll('a')){const box=a.getBoundingClientRect();let row=rows.find(x=>Math.abs(x.top-box.top)<2);if(!row){row={top:box.top,left:box.left,right:box.right};rows.push(row);}else{row.left=Math.min(row.left,box.left);row.right=Math.max(row.right,box.right);}}return {rows,center:(r.left+r.right)/2,width:r.width,bodyWidth:document.documentElement.scrollWidth};});
+  assert.equal(layout.width,width);assert.equal(layout.bodyWidth,width);assert.ok(layout.rows.every(row=>Math.abs((row.left+row.right)/2-layout.center)<2),'Filas centradas');
+  if(width===1920)assert.equal(layout.rows.length,1);if(width===850)assert.ok(layout.rows.length>1);
+ }
  console.log('PASS: 10 páginas originales, navegación dinámica, móvil/escritorio, imagen única y cargada, Markdown, página inexistente, fechas, sin errores JS');
  }finally{await b.close();server.close();}})().catch(e=>{console.error(e);server.close();process.exitCode=1});
