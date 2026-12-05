@@ -2,7 +2,10 @@
  const A=window.AsecorMedia;
  try{
   const data=await A.json('content/ajustes.json');
-  if(typeof data.nombre==='string'&&data.nombre.trim())document.querySelectorAll('.identity strong,footer strong').forEach(el=>el.textContent=data.nombre);
+  if(typeof data.nombre==='string'&&data.nombre.trim())document.querySelectorAll('.identity strong,footer strong').forEach(el=>{
+   if(el.querySelector('.asecor-wordmark')&&data.nombre.trim()==='ASECOR')return;
+   el.textContent=data.nombre;
+  });
   if(typeof data.descripcion==='string'&&data.descripcion.trim()){const el=document.querySelector('.identity small');if(el)el.textContent=data.descripcion;}
  }catch(e){console.warn('Configuración general no disponible',e);}
  const root=document.getElementById('descargas');

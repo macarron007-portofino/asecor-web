@@ -75,3 +75,7 @@ footer .fine{font-size:14px}
  .nav{align-items:stretch;justify-content:flex-start}
  .nav a{white-space:normal;overflow-wrap:anywhere}
 }
+
+/* Caligrafía original facilitada por ASECOR; solo en la cabecera. */
+.identity .asecor-wordmark{display:block;width:132px;max-width:100%;height:auto}
+@media(max-width:760px){.identity .asecor-wordmark{width:112px}}
