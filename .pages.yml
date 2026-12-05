@@ -626,6 +626,23 @@ content:
         label: 'Nombre completo (VA)'
         type: string
 
+      - name: idioma_ca
+        label: 'Mostrar idioma Catalán (CA)'
+        type: boolean
+        description: 'Al desactivar, se oculta en la web y se conservan todos los campos de traducción.'
+      - name: idioma_eu
+        label: 'Mostrar idioma Euskera (EU)'
+        type: boolean
+        description: 'Al desactivar, se oculta en la web y se conservan todos los campos de traducción.'
+      - name: idioma_gl
+        label: 'Mostrar idioma Gallego (GL)'
+        type: boolean
+        description: 'Al desactivar, se oculta en la web y se conservan todos los campos de traducción.'
+      - name: idioma_va
+        label: 'Mostrar idioma Valenciano (VA)'
+        type: boolean
+        description: 'Al desactivar, se oculta en la web y se conservan todos los campos de traducción.'
+
   - name: menu
     label: "Menú y submenús"
     type: file
