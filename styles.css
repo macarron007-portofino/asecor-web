@@ -29,3 +29,5 @@ footer{padding:20px 0}
 }
 
 .cms-feature-image{display:block;max-width:min(100%,680px);width:auto;height:auto;max-height:500px;object-fit:contain;margin:0 auto 20px}.asecor-figure{margin:18px auto 24px;max-width:100%;clear:both}.asecor-figure img{display:block;width:100%;height:auto;object-fit:contain;border-radius:6px}.asecor-figure figcaption{font-size:13px;color:#666;text-align:center;margin-top:6px}.asecor-figure.size-small{width:min(100%,280px)}.asecor-figure.size-medium{width:min(100%,520px)}.asecor-figure.size-large{width:100%}.asecor-figure.align-left{margin-left:0;margin-right:auto}.asecor-figure.align-right{margin-left:auto;margin-right:0}.asecor-figure.align-center{margin-left:auto;margin-right:auto}
+
+.cms-table-wrap{max-width:100%;overflow-x:auto;margin:1rem 0}.cms-content table{border-collapse:collapse;width:100%;text-align:left}.cms-content th,.cms-content td{padding:.55rem .7rem;border:1px solid var(--line);vertical-align:top}.cms-content th{background:var(--soft)}.ultima-modificacion{display:block;margin-top:12px;font-size:12px;opacity:.85}

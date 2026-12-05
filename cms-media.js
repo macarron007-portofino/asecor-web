@@ -12,6 +12,8 @@
   async function json(path) {
     const response = await fetch(path, {cache:'no-cache'});
     if (!response.ok) throw Error('No disponible: ' + path);
+    const date=response.headers.get('Last-Modified');
+    if(date && !isNaN(Date.parse(date))) document.dispatchEvent(new CustomEvent('asecor:content-date',{detail:date}));
     return response.json();
   }
   let pagesPromise, settingsPromise;
@@ -51,7 +53,7 @@
     try {
       const url = new URL(value, document.baseURI);
       if (!['https:','http:','mailto:','tel:'].includes(url.protocol)) return '';
-      if (value.startsWith('//')) return '';
+      if (/^\s*[\\/]{2}/.test(value)) return '';
       return value;
     } catch { return ''; }
   }
@@ -88,8 +90,17 @@
   function render(text) {
     const root=document.createElement('div'); root.className='cms-content';
     let list=null;
-    for(const raw of String(text||'').split('\n')){
-      const s=raw.trim(); if(!s){list=null;continue;}
+    const lines=String(text||'').split('\n');
+    const cells=line=>line.trim().replace(/^\|/,'').replace(/\|$/,'').split('|').map(s=>s.trim());
+    for(let i=0;i<lines.length;i++){
+      const s=lines[i].trim();
+      if(s.includes('|') && i+1<lines.length && cells(lines[i+1]).every(cell=>/^:?-{3,}:?$/.test(cell)) && cells(s).length===cells(lines[i+1]).length){
+        list=null;const wrap=document.createElement('div');wrap.className='cms-table-wrap';const table=document.createElement('table');const thead=document.createElement('thead'),tbody=document.createElement('tbody');const header=cells(s);
+        const row=(parent,items,tag)=>{const tr=document.createElement('tr');for(const item of items){const td=document.createElement(tag);if(tag==='th')td.scope='col';inline(td,item);tr.append(td);}parent.append(tr);};
+        row(thead,header,'th');i++;
+        while(i+1<lines.length && lines[i+1].includes('|') && cells(lines[i+1]).length===header.length){row(tbody,cells(lines[++i]),'td');}
+        table.append(thead,tbody);wrap.append(table);root.append(wrap);continue;
+      } if(!s){list=null;continue;}
       const im=s.match(/^!\[([^\]]*)\]\(([^)]+)\)$/);
       if(im){list=null;const src=asset(im[2]);if(src){const opt=im[1].match(/^\[(small|medium|large)(?: (left|center|right))?\] ?(.*)$/);root.append(figure(src,opt?opt[3]:im[1],opt?opt[1]:'medium',opt?.[2]||'center'));}continue;}
       const h=s.match(/^(#{1,6})\s+(.+)$/);

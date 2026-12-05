@@ -15,9 +15,13 @@ Web estática en HTML, CSS y JavaScript. GitHub Pages aloja el sitio y Pages CMS
 - content/imagenes.json controla tamaño y alineación.
 - assets/uploads/ contiene imágenes y PDF.
 
-Las rutas de medios se normalizan para funcionar bajo /asecor-web/ y en un dominio propio. El intérprete admite párrafos, encabezados, listas, enlaces, énfasis, código en línea e imágenes independientes; no admite HTML arbitrario ni todo Markdown.
+Las rutas de medios se normalizan para funcionar bajo /asecor-web/ y en un dominio propio. El intérprete admite párrafos, encabezados, listas, enlaces, énfasis, código en línea, tablas sencillas e imágenes independientes; no admite HTML arbitrario ni todo Markdown.
 
 No guardar información privada, ni siquiera en páginas marcadas como no publicadas: el repositorio es público.
 
 ## Publicación
 Mantener las rutas relativas; comprobar el dominio y HTTPS desde Settings > Pages al finalizar. El código del CMS se mantiene independiente del alojamiento.
+
+La fecha del pie utiliza Last-Modified de los JSON publicados, cuando el servidor facilita esa cabecera; no representa la fecha del último commit.
+
+Pruebas unitarias: `node tests/cms.test.cjs` (sin dependencias). Las pruebas usan un DOM simulado; no sustituyen las pruebas de navegador.
