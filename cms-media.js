@@ -38,7 +38,7 @@
       const link = document.createElement('a');
       link.href = href; link.textContent = p.titulo;
       if (p.id === current) link.setAttribute('aria-current','page');
-      nav?.append(link);
+      if(nav){const contact=nav.querySelector('a[href="contacto.html"]');nav.insertBefore(link,contact||null);}
       if (cards) { const card = link.cloneNode(true); card.removeAttribute('aria-current'); cards.append(card); }
     }
   }
