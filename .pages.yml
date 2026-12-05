@@ -52,14 +52,50 @@ content:
           regex: '^[a-z0-9]+(-[a-z0-9]+)*$'
           message: 'No se puede guardar: el identificador solo admite letras minúsculas (a-z), números (0-9) y guiones (-). No admite mayúsculas, espacios ni acentos.'
       - name: titulo
-        label: Título
+        label: 'Título (ES)'
         type: string
         required: true
+      - name: titulo_ca
+        label: 'Título (CA)'
+        type: string
+      - name: titulo_eu
+        label: 'Título (EU)'
+        type: string
+      - name: titulo_gl
+        label: 'Título (GL)'
+        type: string
+      - name: titulo_va
+        label: 'Título (VA)'
+        type: string
       - name: resumen
-        label: Resumen
+        label: 'Resumen (ES)'
+        type: text
+      - name: resumen_ca
+        label: 'Resumen (CA)'
+        type: text
+      - name: resumen_eu
+        label: 'Resumen (EU)'
+        type: text
+      - name: resumen_gl
+        label: 'Resumen (GL)'
+        type: text
+      - name: resumen_va
+        label: 'Resumen (VA)'
         type: text
       - name: texto
-        label: Texto principal
+        label: 'Texto principal (ES)'
+        type: rich-text
+      - name: texto_ca
+        label: 'Texto principal (CA)'
+        type: rich-text
+      - name: texto_eu
+        label: 'Texto principal (EU)'
+        type: rich-text
+      - name: texto_gl
+        label: 'Texto principal (GL)'
+        type: rich-text
+      - name: texto_va
+        label: 'Texto principal (VA)'
         type: rich-text
       - name: imagen
         label: Imagen
@@ -78,10 +114,34 @@ content:
     format: json
     fields:
       - name: titulo
-        label: Título
+        label: 'Título (ES)'
+        type: string
+      - name: titulo_ca
+        label: 'Título (CA)'
+        type: string
+      - name: titulo_eu
+        label: 'Título (EU)'
+        type: string
+      - name: titulo_gl
+        label: 'Título (GL)'
+        type: string
+      - name: titulo_va
+        label: 'Título (VA)'
         type: string
       - name: texto
-        label: Contenido
+        label: 'Contenido (ES)'
+        type: rich-text
+      - name: texto_ca
+        label: 'Contenido (CA)'
+        type: rich-text
+      - name: texto_eu
+        label: 'Contenido (EU)'
+        type: rich-text
+      - name: texto_gl
+        label: 'Contenido (GL)'
+        type: rich-text
+      - name: texto_va
+        label: 'Contenido (VA)'
         type: rich-text
       - name: imagen
         label: Imagen destacada
@@ -94,10 +154,34 @@ content:
     format: json
     fields:
       - name: titulo
-        label: Título
+        label: 'Título (ES)'
+        type: string
+      - name: titulo_ca
+        label: 'Título (CA)'
+        type: string
+      - name: titulo_eu
+        label: 'Título (EU)'
+        type: string
+      - name: titulo_gl
+        label: 'Título (GL)'
+        type: string
+      - name: titulo_va
+        label: 'Título (VA)'
         type: string
       - name: texto
-        label: Contenido
+        label: 'Contenido (ES)'
+        type: rich-text
+      - name: texto_ca
+        label: 'Contenido (CA)'
+        type: rich-text
+      - name: texto_eu
+        label: 'Contenido (EU)'
+        type: rich-text
+      - name: texto_gl
+        label: 'Contenido (GL)'
+        type: rich-text
+      - name: texto_va
+        label: 'Contenido (VA)'
         type: rich-text
       - name: imagen
         label: Imagen destacada
@@ -110,10 +194,34 @@ content:
     format: json
     fields:
       - name: titulo
-        label: Título
+        label: 'Título (ES)'
+        type: string
+      - name: titulo_ca
+        label: 'Título (CA)'
+        type: string
+      - name: titulo_eu
+        label: 'Título (EU)'
+        type: string
+      - name: titulo_gl
+        label: 'Título (GL)'
+        type: string
+      - name: titulo_va
+        label: 'Título (VA)'
         type: string
       - name: texto
-        label: Contenido
+        label: 'Contenido (ES)'
+        type: rich-text
+      - name: texto_ca
+        label: 'Contenido (CA)'
+        type: rich-text
+      - name: texto_eu
+        label: 'Contenido (EU)'
+        type: rich-text
+      - name: texto_gl
+        label: 'Contenido (GL)'
+        type: rich-text
+      - name: texto_va
+        label: 'Contenido (VA)'
         type: rich-text
       - name: imagen
         label: Imagen destacada
@@ -126,10 +234,34 @@ content:
     format: json
     fields:
       - name: titulo
-        label: Título
+        label: 'Título (ES)'
+        type: string
+      - name: titulo_ca
+        label: 'Título (CA)'
+        type: string
+      - name: titulo_eu
+        label: 'Título (EU)'
+        type: string
+      - name: titulo_gl
+        label: 'Título (GL)'
+        type: string
+      - name: titulo_va
+        label: 'Título (VA)'
         type: string
       - name: texto
-        label: Contenido
+        label: 'Contenido (ES)'
+        type: rich-text
+      - name: texto_ca
+        label: 'Contenido (CA)'
+        type: rich-text
+      - name: texto_eu
+        label: 'Contenido (EU)'
+        type: rich-text
+      - name: texto_gl
+        label: 'Contenido (GL)'
+        type: rich-text
+      - name: texto_va
+        label: 'Contenido (VA)'
         type: rich-text
       - name: imagen
         label: Imagen destacada
@@ -142,10 +274,34 @@ content:
     format: json
     fields:
       - name: titulo
-        label: Título
+        label: 'Título (ES)'
+        type: string
+      - name: titulo_ca
+        label: 'Título (CA)'
+        type: string
+      - name: titulo_eu
+        label: 'Título (EU)'
+        type: string
+      - name: titulo_gl
+        label: 'Título (GL)'
+        type: string
+      - name: titulo_va
+        label: 'Título (VA)'
         type: string
       - name: texto
-        label: Contenido
+        label: 'Contenido (ES)'
+        type: rich-text
+      - name: texto_ca
+        label: 'Contenido (CA)'
+        type: rich-text
+      - name: texto_eu
+        label: 'Contenido (EU)'
+        type: rich-text
+      - name: texto_gl
+        label: 'Contenido (GL)'
+        type: rich-text
+      - name: texto_va
+        label: 'Contenido (VA)'
         type: rich-text
       - name: imagen
         label: Imagen destacada
@@ -158,10 +314,34 @@ content:
     format: json
     fields:
       - name: titulo
-        label: Título
+        label: 'Título (ES)'
+        type: string
+      - name: titulo_ca
+        label: 'Título (CA)'
+        type: string
+      - name: titulo_eu
+        label: 'Título (EU)'
+        type: string
+      - name: titulo_gl
+        label: 'Título (GL)'
+        type: string
+      - name: titulo_va
+        label: 'Título (VA)'
         type: string
       - name: texto
-        label: Contenido
+        label: 'Contenido (ES)'
+        type: rich-text
+      - name: texto_ca
+        label: 'Contenido (CA)'
+        type: rich-text
+      - name: texto_eu
+        label: 'Contenido (EU)'
+        type: rich-text
+      - name: texto_gl
+        label: 'Contenido (GL)'
+        type: rich-text
+      - name: texto_va
+        label: 'Contenido (VA)'
         type: rich-text
       - name: imagen
         label: Imagen destacada
@@ -174,10 +354,34 @@ content:
     format: json
     fields:
       - name: titulo
-        label: Título
+        label: 'Título (ES)'
+        type: string
+      - name: titulo_ca
+        label: 'Título (CA)'
+        type: string
+      - name: titulo_eu
+        label: 'Título (EU)'
+        type: string
+      - name: titulo_gl
+        label: 'Título (GL)'
+        type: string
+      - name: titulo_va
+        label: 'Título (VA)'
         type: string
       - name: texto
-        label: Contenido
+        label: 'Contenido (ES)'
+        type: rich-text
+      - name: texto_ca
+        label: 'Contenido (CA)'
+        type: rich-text
+      - name: texto_eu
+        label: 'Contenido (EU)'
+        type: rich-text
+      - name: texto_gl
+        label: 'Contenido (GL)'
+        type: rich-text
+      - name: texto_va
+        label: 'Contenido (VA)'
         type: rich-text
       - name: imagen
         label: Imagen destacada
@@ -190,10 +394,34 @@ content:
     format: json
     fields:
       - name: titulo
-        label: Título
+        label: 'Título (ES)'
+        type: string
+      - name: titulo_ca
+        label: 'Título (CA)'
+        type: string
+      - name: titulo_eu
+        label: 'Título (EU)'
+        type: string
+      - name: titulo_gl
+        label: 'Título (GL)'
+        type: string
+      - name: titulo_va
+        label: 'Título (VA)'
         type: string
       - name: texto
-        label: Contenido
+        label: 'Contenido (ES)'
+        type: rich-text
+      - name: texto_ca
+        label: 'Contenido (CA)'
+        type: rich-text
+      - name: texto_eu
+        label: 'Contenido (EU)'
+        type: rich-text
+      - name: texto_gl
+        label: 'Contenido (GL)'
+        type: rich-text
+      - name: texto_va
+        label: 'Contenido (VA)'
         type: rich-text
       - name: imagen
         label: Imagen destacada
@@ -206,10 +434,34 @@ content:
     format: json
     fields:
       - name: titulo
-        label: Título
+        label: 'Título (ES)'
+        type: string
+      - name: titulo_ca
+        label: 'Título (CA)'
+        type: string
+      - name: titulo_eu
+        label: 'Título (EU)'
+        type: string
+      - name: titulo_gl
+        label: 'Título (GL)'
+        type: string
+      - name: titulo_va
+        label: 'Título (VA)'
         type: string
       - name: texto
-        label: Contenido
+        label: 'Contenido (ES)'
+        type: rich-text
+      - name: texto_ca
+        label: 'Contenido (CA)'
+        type: rich-text
+      - name: texto_eu
+        label: 'Contenido (EU)'
+        type: rich-text
+      - name: texto_gl
+        label: 'Contenido (GL)'
+        type: rich-text
+      - name: texto_va
+        label: 'Contenido (VA)'
         type: rich-text
       - name: imagen
         label: Imagen destacada
@@ -222,10 +474,34 @@ content:
     format: json
     fields:
       - name: titulo
-        label: Título
+        label: 'Título (ES)'
+        type: string
+      - name: titulo_ca
+        label: 'Título (CA)'
+        type: string
+      - name: titulo_eu
+        label: 'Título (EU)'
+        type: string
+      - name: titulo_gl
+        label: 'Título (GL)'
+        type: string
+      - name: titulo_va
+        label: 'Título (VA)'
         type: string
       - name: texto
-        label: Contenido
+        label: 'Contenido (ES)'
+        type: rich-text
+      - name: texto_ca
+        label: 'Contenido (CA)'
+        type: rich-text
+      - name: texto_eu
+        label: 'Contenido (EU)'
+        type: rich-text
+      - name: texto_gl
+        label: 'Contenido (GL)'
+        type: rich-text
+      - name: texto_va
+        label: 'Contenido (VA)'
         type: rich-text
       - name: imagen
         label: Imagen destacada
@@ -251,9 +527,21 @@ content:
             - name: agenda
               label: Agenda
       - name: titulo
-        label: Título
+        label: 'Título (ES)'
         type: string
         required: true
+      - name: titulo_ca
+        label: 'Título (CA)'
+        type: string
+      - name: titulo_eu
+        label: 'Título (EU)'
+        type: string
+      - name: titulo_gl
+        label: 'Título (GL)'
+        type: string
+      - name: titulo_va
+        label: 'Título (VA)'
+        type: string
       - name: fecha
         label: Fecha (AAAA-MM-DD)
         type: string
@@ -262,7 +550,19 @@ content:
           regex: '^\\d{4}-\\d{2}-\\d{2}$'
           message: 'Introduce una fecha con formato AAAA-MM-DD.'
       - name: texto
-        label: Contenido
+        label: 'Contenido (ES)'
+        type: rich-text
+      - name: texto_ca
+        label: 'Contenido (CA)'
+        type: rich-text
+      - name: texto_eu
+        label: 'Contenido (EU)'
+        type: rich-text
+      - name: texto_gl
+        label: 'Contenido (GL)'
+        type: rich-text
+      - name: texto_va
+        label: 'Contenido (VA)'
         type: rich-text
       - name: imagen
         label: Imagen
@@ -279,9 +579,21 @@ content:
     list: true
     fields:
       - name: titulo
-        label: Título
+        label: 'Título (ES)'
         type: string
         required: true
+      - name: titulo_ca
+        label: 'Título (CA)'
+        type: string
+      - name: titulo_eu
+        label: 'Título (EU)'
+        type: string
+      - name: titulo_gl
+        label: 'Título (GL)'
+        type: string
+      - name: titulo_va
+        label: 'Título (VA)'
+        type: string
       - name: archivo
         label: PDF
         type: file
@@ -299,7 +611,19 @@ content:
         label: Nombre corto de la asociación
         type: string
       - name: descripcion
-        label: Nombre completo
+        label: 'Nombre completo (ES)'
+        type: string
+      - name: descripcion_ca
+        label: 'Nombre completo (CA)'
+        type: string
+      - name: descripcion_eu
+        label: 'Nombre completo (EU)'
+        type: string
+      - name: descripcion_gl
+        label: 'Nombre completo (GL)'
+        type: string
+      - name: descripcion_va
+        label: 'Nombre completo (VA)'
         type: string
 
   - name: menu
@@ -318,9 +642,21 @@ content:
           regex: '^[a-z0-9]+(-[a-z0-9]+)*$'
           message: 'Utiliza solo minúsculas, números y guiones.'
       - name: titulo
-        label: Texto del menú
+        label: 'Texto del menú (ES)'
         type: string
         required: true
+      - name: titulo_ca
+        label: 'Texto del menú (CA)'
+        type: string
+      - name: titulo_eu
+        label: 'Texto del menú (EU)'
+        type: string
+      - name: titulo_gl
+        label: 'Texto del menú (GL)'
+        type: string
+      - name: titulo_va
+        label: 'Texto del menú (VA)'
+        type: string
       - name: destino
         label: Página de destino
         type: string
