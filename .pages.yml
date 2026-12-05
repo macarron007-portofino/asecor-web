@@ -107,6 +107,191 @@ content:
         label: Orden en el menú
         type: number
 
+  - name: actualidad
+    label: '-Noticias, actividades y agenda'
+    type: file
+    path: content/actualidad.json
+    format: json
+    list: true
+    fields:
+      - name: tipo
+        label: Tipo
+        type: select
+        required: true
+        options:
+          values:
+            - name: noticia
+              label: Noticia
+            - name: actividad
+              label: Actividad
+            - name: agenda
+              label: Agenda
+      - name: titulo
+        label: 'Título (ES)'
+        type: string
+        required: true
+      - name: titulo_ca
+        label: 'Título (CA)'
+        type: string
+      - name: titulo_eu
+        label: 'Título (EU)'
+        type: string
+      - name: titulo_gl
+        label: 'Título (GL)'
+        type: string
+      - name: titulo_va
+        label: 'Título (VA)'
+        type: string
+      - name: fecha
+        label: Fecha (AAAA-MM-DD)
+        type: string
+        required: true
+        pattern:
+          regex: '^\\d{4}-\\d{2}-\\d{2}$'
+          message: 'Introduce una fecha con formato AAAA-MM-DD.'
+      - name: texto
+        label: 'Contenido (ES)'
+        type: rich-text
+      - name: texto_ca
+        label: 'Contenido (CA)'
+        type: rich-text
+      - name: texto_eu
+        label: 'Contenido (EU)'
+        type: rich-text
+      - name: texto_gl
+        label: 'Contenido (GL)'
+        type: rich-text
+      - name: texto_va
+        label: 'Contenido (VA)'
+        type: rich-text
+      - name: imagen
+        label: Imagen
+        type: image
+      - name: publicada
+        label: Publicada
+        type: boolean
+
+  - name: descargas
+    label: '-Documentos descargables'
+    type: file
+    path: content/descargas.json
+    format: json
+    list: true
+    fields:
+      - name: titulo
+        label: 'Título (ES)'
+        type: string
+        required: true
+      - name: titulo_ca
+        label: 'Título (CA)'
+        type: string
+      - name: titulo_eu
+        label: 'Título (EU)'
+        type: string
+      - name: titulo_gl
+        label: 'Título (GL)'
+        type: string
+      - name: titulo_va
+        label: 'Título (VA)'
+        type: string
+      - name: archivo
+        label: PDF
+        type: file
+        required: true
+      - name: publicada
+        label: Publicado
+        type: boolean
+
+  - name: ajustes_generales
+    label: '-Configuración general'
+    type: file
+    path: content/ajustes.json
+    format: json
+    fields:
+      - name: nombre
+        label: Nombre corto de la asociación
+        type: string
+      - name: descripcion
+        label: 'Nombre completo (ES)'
+        type: string
+      - name: descripcion_ca
+        label: 'Nombre completo (CA)'
+        type: string
+      - name: descripcion_eu
+        label: 'Nombre completo (EU)'
+        type: string
+      - name: descripcion_gl
+        label: 'Nombre completo (GL)'
+        type: string
+      - name: descripcion_va
+        label: 'Nombre completo (VA)'
+        type: string
+
+      - name: idioma_ca
+        label: 'Mostrar idioma Catalán (CA)'
+        type: boolean
+        description: 'Al desactivar, se oculta en la web y se conservan todos los campos de traducción.'
+      - name: idioma_eu
+        label: 'Mostrar idioma Euskera (EU)'
+        type: boolean
+        description: 'Al desactivar, se oculta en la web y se conservan todos los campos de traducción.'
+      - name: idioma_gl
+        label: 'Mostrar idioma Gallego (GL)'
+        type: boolean
+        description: 'Al desactivar, se oculta en la web y se conservan todos los campos de traducción.'
+      - name: idioma_va
+        label: 'Mostrar idioma Valenciano (VA)'
+        type: boolean
+        description: 'Al desactivar, se oculta en la web y se conservan todos los campos de traducción.'
+
+  - name: menu
+    label: '-Menú y submenús'
+    type: file
+    path: content/menu.json
+    format: json
+    list: true
+    fields:
+      - name: id
+        label: Identificador único
+        type: string
+        required: true
+        description: "Usa letras minúsculas, números y guiones. No cambies el identificador sin actualizar los hijos."
+        pattern:
+          regex: '^[a-z0-9]+(-[a-z0-9]+)*$'
+          message: 'Utiliza solo minúsculas, números y guiones.'
+      - name: titulo
+        label: 'Texto del menú (ES)'
+        type: string
+        required: true
+      - name: titulo_ca
+        label: 'Texto del menú (CA)'
+        type: string
+      - name: titulo_eu
+        label: 'Texto del menú (EU)'
+        type: string
+      - name: titulo_gl
+        label: 'Texto del menú (GL)'
+        type: string
+      - name: titulo_va
+        label: 'Texto del menú (VA)'
+        type: string
+      - name: destino
+        label: Página de destino
+        type: string
+        required: true
+        description: "Para páginas originales usa su archivo HTML (asociacion.html, historia.html, etc.). Para páginas adicionales usa su identificador (slug), sin .html."
+      - name: padre
+        label: Identificador del menú padre
+        type: string
+        description: "Déjalo vacío para un menú principal. Escribe el identificador de otro menú para crear un submenú, a cualquier profundidad."
+      - name: orden
+        label: Orden entre opciones del mismo nivel
+        type: number
+      - name: visible
+        label: Visible en el menú
+        type: boolean
+        description: "Al ocultar una opción, también se ocultan sus hijos. Contacto permanece siempre al final."
+
   - name: original_index
     label: "Inicio"
     type: file
@@ -506,187 +691,3 @@ content:
       - name: imagen
         label: Imagen destacada
         type: image
-
-  - name: actualidad
-    label: "Noticias, actividades y agenda"
-    type: file
-    path: content/actualidad.json
-    format: json
-    list: true
-    fields:
-      - name: tipo
-        label: Tipo
-        type: select
-        required: true
-        options:
-          values:
-            - name: noticia
-              label: Noticia
-            - name: actividad
-              label: Actividad
-            - name: agenda
-              label: Agenda
-      - name: titulo
-        label: 'Título (ES)'
-        type: string
-        required: true
-      - name: titulo_ca
-        label: 'Título (CA)'
-        type: string
-      - name: titulo_eu
-        label: 'Título (EU)'
-        type: string
-      - name: titulo_gl
-        label: 'Título (GL)'
-        type: string
-      - name: titulo_va
-        label: 'Título (VA)'
-        type: string
-      - name: fecha
-        label: Fecha (AAAA-MM-DD)
-        type: string
-        required: true
-        pattern:
-          regex: '^\\d{4}-\\d{2}-\\d{2}$'
-          message: 'Introduce una fecha con formato AAAA-MM-DD.'
-      - name: texto
-        label: 'Contenido (ES)'
-        type: rich-text
-      - name: texto_ca
-        label: 'Contenido (CA)'
-        type: rich-text
-      - name: texto_eu
-        label: 'Contenido (EU)'
-        type: rich-text
-      - name: texto_gl
-        label: 'Contenido (GL)'
-        type: rich-text
-      - name: texto_va
-        label: 'Contenido (VA)'
-        type: rich-text
-      - name: imagen
-        label: Imagen
-        type: image
-      - name: publicada
-        label: Publicada
-        type: boolean
-
-  - name: descargas
-    label: "Documentos descargables"
-    type: file
-    path: content/descargas.json
-    format: json
-    list: true
-    fields:
-      - name: titulo
-        label: 'Título (ES)'
-        type: string
-        required: true
-      - name: titulo_ca
-        label: 'Título (CA)'
-        type: string
-      - name: titulo_eu
-        label: 'Título (EU)'
-        type: string
-      - name: titulo_gl
-        label: 'Título (GL)'
-        type: string
-      - name: titulo_va
-        label: 'Título (VA)'
-        type: string
-      - name: archivo
-        label: PDF
-        type: file
-        required: true
-      - name: publicada
-        label: Publicado
-        type: boolean
-  - name: ajustes_generales
-    label: "Configuración general"
-    type: file
-    path: content/ajustes.json
-    format: json
-    fields:
-      - name: nombre
-        label: Nombre corto de la asociación
-        type: string
-      - name: descripcion
-        label: 'Nombre completo (ES)'
-        type: string
-      - name: descripcion_ca
-        label: 'Nombre completo (CA)'
-        type: string
-      - name: descripcion_eu
-        label: 'Nombre completo (EU)'
-        type: string
-      - name: descripcion_gl
-        label: 'Nombre completo (GL)'
-        type: string
-      - name: descripcion_va
-        label: 'Nombre completo (VA)'
-        type: string
-
-      - name: idioma_ca
-        label: 'Mostrar idioma Catalán (CA)'
-        type: boolean
-        description: 'Al desactivar, se oculta en la web y se conservan todos los campos de traducción.'
-      - name: idioma_eu
-        label: 'Mostrar idioma Euskera (EU)'
-        type: boolean
-        description: 'Al desactivar, se oculta en la web y se conservan todos los campos de traducción.'
-      - name: idioma_gl
-        label: 'Mostrar idioma Gallego (GL)'
-        type: boolean
-        description: 'Al desactivar, se oculta en la web y se conservan todos los campos de traducción.'
-      - name: idioma_va
-        label: 'Mostrar idioma Valenciano (VA)'
-        type: boolean
-        description: 'Al desactivar, se oculta en la web y se conservan todos los campos de traducción.'
-
-  - name: menu
-    label: "Menú y submenús"
-    type: file
-    path: content/menu.json
-    format: json
-    list: true
-    fields:
-      - name: id
-        label: Identificador único
-        type: string
-        required: true
-        description: "Usa letras minúsculas, números y guiones. No cambies el identificador sin actualizar los hijos."
-        pattern:
-          regex: '^[a-z0-9]+(-[a-z0-9]+)*$'
-          message: 'Utiliza solo minúsculas, números y guiones.'
-      - name: titulo
-        label: 'Texto del menú (ES)'
-        type: string
-        required: true
-      - name: titulo_ca
-        label: 'Texto del menú (CA)'
-        type: string
-      - name: titulo_eu
-        label: 'Texto del menú (EU)'
-        type: string
-      - name: titulo_gl
-        label: 'Texto del menú (GL)'
-        type: string
-      - name: titulo_va
-        label: 'Texto del menú (VA)'
-        type: string
-      - name: destino
-        label: Página de destino
-        type: string
-        required: true
-        description: "Para páginas originales usa su archivo HTML (asociacion.html, historia.html, etc.). Para páginas adicionales usa su identificador (slug), sin .html."
-      - name: padre
-        label: Identificador del menú padre
-        type: string
-        description: "Déjalo vacío para un menú principal. Escribe el identificador de otro menú para crear un submenú, a cualquier profundidad."
-      - name: orden
-        label: Orden entre opciones del mismo nivel
-        type: number
-      - name: visible
-        label: Visible en el menú
-        type: boolean
-        description: "Al ocultar una opción, también se ocultan sus hijos. Contacto permanece siempre al final."
