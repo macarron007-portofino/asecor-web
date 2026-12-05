@@ -1,4 +1,5 @@
 (async function () {
+ await window.AsecorI18n.ready;
   const A=window.AsecorMedia;
   const article=document.querySelector('article[data-page]');
   const cards=article?.querySelector('.cards');
