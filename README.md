@@ -1,1 +1,23 @@
-# asecor-web
+# ASECOR — sitio web
+
+Web estática en HTML, CSS y JavaScript. GitHub Pages aloja el sitio y Pages CMS edita los ficheros JSON mediante commits.
+
+## Desarrollo
+- main: producción y edición editorial habitual.
+- develop: cambios técnicos para revisar mediante pull request.
+- Servir los archivos por HTTP (por ejemplo, python -m http.server 8000), no mediante file://.
+- Verificar inicio, páginas originales, navegación móvil y páginas adicionales antes de fusionar.
+
+## CMS
+- .pages.yml define los formularios.
+- content/originales/ contiene las páginas originales.
+- content/paginas.json contiene páginas adicionales con slug único, título, resumen, texto, imagen, publicada y orden.
+- content/imagenes.json controla tamaño y alineación.
+- assets/uploads/ contiene imágenes y PDF.
+
+Las rutas de medios se normalizan para funcionar bajo /asecor-web/ y en un dominio propio. El intérprete admite párrafos, encabezados, listas, enlaces, énfasis, código en línea e imágenes independientes; no admite HTML arbitrario ni todo Markdown.
+
+No guardar información privada, ni siquiera en páginas marcadas como no publicadas: el repositorio es público.
+
+## Publicación
+Mantener las rutas relativas; comprobar el dominio y HTTPS desde Settings > Pages al finalizar. El código del CMS se mantiene independiente del alojamiento.
