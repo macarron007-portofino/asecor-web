@@ -81,12 +81,16 @@
         const panel=document.createElement('div');panel.className='submenu-panel';panel.id='submenu-'+node.id;panel.hidden=true;button.setAttribute('aria-controls',panel.id);line.append(button);item.append(panel);
         for(const child of node.children)panel.append(build(child,depth+1));
         controls.push({button,panel,item});
-        button.addEventListener('click',()=>{
-          if(!panel.hidden){close(button,panel);return;}
+        const hoverDesktop=matchMedia('(min-width:761px) and (hover:hover) and (pointer:fine)');
+        const open=()=>{
           for(const other of controls)if(other.item.parentElement===item.parentElement&&other.item!==item)close(other.button,other.panel);
           panel.hidden=false;button.setAttribute('aria-expanded','true');
           if(depth===0&&matchMedia('(min-width:761px)').matches){panel.style.left='0px';const rect=panel.getBoundingClientRect();const shift=Math.max(12-rect.left,Math.min(0,innerWidth-12-rect.right));panel.style.left=shift+'px';}
-        });
+        };
+        button.addEventListener('click',()=>{if(panel.hidden)open();else close(button,panel);});
+        item.addEventListener('pointerenter',event=>{if(hoverDesktop.matches&&event.pointerType==='mouse'&&panel.hidden)open();});
+        item.addEventListener('pointerleave',event=>{if(hoverDesktop.matches&&event.pointerType==='mouse'&&!panel.contains(document.activeElement))close(button,panel);});
+        item.addEventListener('focusout',event=>{if(!item.contains(event.relatedTarget)&&!item.matches(':hover'))close(button,panel);});
       }
       return item;
     }
