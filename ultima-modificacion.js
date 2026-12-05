@@ -8,6 +8,6 @@
     if(!Number.isFinite(timestamp)||timestamp<=latest)return;
     latest=timestamp;
     if(!label){label=document.createElement('small');label.className='ultima-modificacion';footer.append(label);}
-    label.textContent='Última actualización del contenido: '+new Intl.DateTimeFormat('es-ES',{dateStyle:'medium',timeStyle:'short',timeZone:'Europe/Madrid'}).format(latest);
+    label.textContent=window.AsecorI18n.t("Última actualización del contenido: ")+new Intl.DateTimeFormat(window.AsecorI18n.locale,{dateStyle:'medium',timeStyle:'short',timeZone:'Europe/Madrid'}).format(latest);
   });
 })();
