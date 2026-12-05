@@ -1,4 +1,5 @@
 (async function(){
+ await window.AsecorI18n.ready;
  const root=document.getElementById('actualidad'),A=window.AsecorMedia;
  const groups=[['noticia',window.AsecorI18n.t("Noticias")],['actividad',window.AsecorI18n.t("Actividades")],['agenda',window.AsecorI18n.t("Agenda")]];
  try{
