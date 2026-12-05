@@ -1,6 +1,7 @@
 /* Utilidades compartidas por las páginas originales y adicionales. */
 (function () {
   'use strict';
+  const I=window.AsecorI18n;
   const slug = value => String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   function asset(value, kind = 'image') {
     if (typeof value !== 'string') return '';
@@ -28,11 +29,11 @@
         if (!id || seen.has(id)) { console.warn('Identificador inválido o duplicado:', id); return false; }
         seen.add(id);
         return p.publicada === true;
-      }).map(p => ({...p, id:slug(p.slug || p.titulo)})).sort((a,b)=>(Number.isFinite(a.orden)?a.orden:999)-(Number.isFinite(b.orden)?b.orden:999));
+      }).map(p => ({...I.local(p), id:slug(p.slug || p.titulo)})).sort((a,b)=>(Number.isFinite(a.orden)?a.orden:999)-(Number.isFinite(b.orden)?b.orden:999));
     });
   }
   // Versionar los enlaces evita reutilizar HTML antiguo al navegar tras un despliegue.
-  const versionedHref=href=>href.includes('?')?href:href+'?nav=20261205-9';
+  const versionedHref=href=>I.href(href.includes('?')?href:href+'?nav=20261205-11');
   const originalDestinations=new Set(['index.html','asociacion.html','historia.html','resultados.html','documentacion.html','agentes-de-salud.html','educacion-sanitaria.html','apoyo-psicologico.html','voluntariado.html','actualidad.html','contacto.html']);
   function menuTree(config, items) {
     if(!Array.isArray(config))throw Error('Configuración de menú inválida');
@@ -45,7 +46,7 @@
       const href=originalDestinations.has(target)?target:page?'pagina.html?id='+encodeURIComponent(page.id):'';
       if(!href)continue;
       assigned.add(target);
-      byId.set(id,{id,titulo:p.titulo,href,padre:slug(p.padre),orden:Number.isFinite(p.orden)?p.orden:(i+1)*10,visible:p.visible!==false,children:[]});
+      byId.set(id,{id,titulo:I.local(p).titulo,href,padre:slug(p.padre),orden:Number.isFinite(p.orden)?p.orden:(i+1)*10,visible:p.visible!==false,children:[]});
     }
     for(const p of items){
       if(assigned.has(p.id))continue;
@@ -60,15 +61,15 @@
     const roots=[];
     for(const node of byId.values()){const parent=byId.get(node.padre);if(parent)parent.children.push(node);else roots.push(node);}
     const sort=nodes=>nodes.filter(n=>n.visible).sort((a,b)=>a.orden-b.orden).map(n=>({...n,children:sort(n.children)}));
-    return [...sort(roots),{id:'contacto',titulo:'Contacto',href:'contacto.html',children:[]}];
+    return [...sort(roots),{id:'contacto',titulo:I.t('Contacto'),href:'contacto.html',children:[]}];
   }
   async function navigation(items, current, cards) {
     const nav=document.getElementById('nav');
-    if(cards)for(const p of items){const a=document.createElement('a');a.href='pagina.html?id='+encodeURIComponent(p.id);a.textContent=p.titulo;cards.append(a);}
+    if(cards)for(const p of items){const a=document.createElement('a');a.href=I.href('pagina.html?id='+encodeURIComponent(p.id));a.textContent=p.titulo;cards.append(a);}
     if(!nav)return;
     let roots;
     try{roots=menuTree(await json('content/menu.json'),items);}
-    catch(error){console.warn('Menú personalizado no disponible',error);for(const p of items){const a=document.createElement('a');a.href='pagina.html?id='+encodeURIComponent(p.id);a.textContent=p.titulo;if(p.id===current)a.setAttribute('aria-current','page');const item=document.createElement('div');item.className='menu-item';const line=document.createElement('div');line.className='menu-line';line.append(a);item.append(line);const contact=Array.from(nav.children).find(el=>el.querySelector('a[href^="contacto.html"]'));nav.insertBefore(item,contact||null);}return;}
+    catch(error){console.warn('Menú personalizado no disponible',error);for(const p of items){const a=document.createElement('a');a.href=I.href('pagina.html?id='+encodeURIComponent(p.id));a.textContent=p.titulo;if(p.id===current)a.setAttribute('aria-current','page');const item=document.createElement('div');item.className='menu-item';const line=document.createElement('div');line.className='menu-line';line.append(a);item.append(line);const contact=Array.from(nav.children).find(el=>el.querySelector('a[href*="contacto.html"]'));nav.insertBefore(item,contact||null);}return;}
     const active=current?'pagina.html?id='+encodeURIComponent(current):location.pathname.split('/').pop()||'index.html';
     const close=(button,panel)=>{button.setAttribute('aria-expanded','false');panel.hidden=true;for(const child of panel.querySelectorAll('button[aria-expanded="true"]')){child.setAttribute('aria-expanded','false');document.getElementById(child.getAttribute('aria-controls')).hidden=true;}};
     const controls=[];
@@ -77,7 +78,7 @@
       const line=document.createElement('div');line.className='menu-line';
       const link=document.createElement('a');link.href=versionedHref(node.href);link.textContent=node.titulo;if(node.href===active)link.setAttribute('aria-current','page');line.append(link);item.append(line);
       if(node.children.length){
-        const button=document.createElement('button');button.type='button';button.className='submenu-toggle';button.setAttribute('aria-label','Submenú de '+node.titulo);button.setAttribute('aria-expanded','false');button.textContent='▾';
+        const button=document.createElement('button');button.type='button';button.className='submenu-toggle';button.setAttribute('aria-label',I.t('Submenú de ')+node.titulo);button.setAttribute('aria-expanded','false');button.textContent='▾';
         const panel=document.createElement('div');panel.className='submenu-panel';panel.id='submenu-'+node.id;panel.hidden=true;button.setAttribute('aria-controls',panel.id);line.append(button);item.append(panel);
         for(const child of node.children)panel.append(build(child,depth+1));
         controls.push({button,panel,item});
@@ -122,7 +123,7 @@
       let node;
       if (m[2] !== undefined && !m[0].startsWith('!')) {
         const href = safeLink(m[3]);
-        if (href) { node = document.createElement('a'); node.href = href; node.textContent = m[2]; }
+        if (href) { node = document.createElement('a'); node.href = I.href(href); node.textContent = m[2]; }
       } else if (m[4] || m[5]) { node = document.createElement('strong'); node.textContent=m[4]||m[5]; }
       else if (m[6] || m[7]) { node = document.createElement('em'); node.textContent=m[6]||m[7]; }
       else if (m[8]) { node = document.createElement('code'); node.textContent=m[8]; }
