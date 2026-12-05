@@ -31,6 +31,8 @@
       }).map(p => ({...p, id:slug(p.slug || p.titulo)})).sort((a,b)=>(Number.isFinite(a.orden)?a.orden:999)-(Number.isFinite(b.orden)?b.orden:999));
     });
   }
+  // Versionar los enlaces evita reutilizar HTML antiguo al navegar tras un despliegue.
+  const versionedHref=href=>href.includes('?')?href:href+'?nav=20261205-9';
   const originalDestinations=new Set(['index.html','asociacion.html','historia.html','resultados.html','documentacion.html','agentes-de-salud.html','educacion-sanitaria.html','apoyo-psicologico.html','voluntariado.html','actualidad.html','contacto.html']);
   function menuTree(config, items) {
     if(!Array.isArray(config))throw Error('Configuración de menú inválida');
@@ -66,14 +68,14 @@
     if(!nav)return;
     let roots;
     try{roots=menuTree(await json('content/menu.json'),items);}
-    catch(error){console.warn('Menú personalizado no disponible',error);for(const p of items){const a=document.createElement('a');a.href='pagina.html?id='+encodeURIComponent(p.id);a.textContent=p.titulo;if(p.id===current)a.setAttribute('aria-current','page');nav.insertBefore(a,nav.querySelector('a[href="contacto.html"]'));}return;}
+    catch(error){console.warn('Menú personalizado no disponible',error);for(const p of items){const a=document.createElement('a');a.href='pagina.html?id='+encodeURIComponent(p.id);a.textContent=p.titulo;if(p.id===current)a.setAttribute('aria-current','page');const item=document.createElement('div');item.className='menu-item';const line=document.createElement('div');line.className='menu-line';line.append(a);item.append(line);const contact=Array.from(nav.children).find(el=>el.querySelector('a[href^="contacto.html"]'));nav.insertBefore(item,contact||null);}return;}
     const active=current?'pagina.html?id='+encodeURIComponent(current):location.pathname.split('/').pop()||'index.html';
     const close=(button,panel)=>{button.setAttribute('aria-expanded','false');panel.hidden=true;for(const child of panel.querySelectorAll('button[aria-expanded="true"]')){child.setAttribute('aria-expanded','false');document.getElementById(child.getAttribute('aria-controls')).hidden=true;}};
     const controls=[];
     function build(node,depth){
       const item=document.createElement('div');item.className='menu-item';
       const line=document.createElement('div');line.className='menu-line';
-      const link=document.createElement('a');link.href=node.href;link.textContent=node.titulo;if(node.href===active)link.setAttribute('aria-current','page');line.append(link);item.append(line);
+      const link=document.createElement('a');link.href=versionedHref(node.href);link.textContent=node.titulo;if(node.href===active)link.setAttribute('aria-current','page');line.append(link);item.append(line);
       if(node.children.length){
         const button=document.createElement('button');button.type='button';button.className='submenu-toggle';button.setAttribute('aria-label','Submenú de '+node.titulo);button.setAttribute('aria-expanded','false');button.textContent='▾';
         const panel=document.createElement('div');panel.className='submenu-panel';panel.id='submenu-'+node.id;panel.hidden=true;button.setAttribute('aria-controls',panel.id);line.append(button);item.append(panel);
