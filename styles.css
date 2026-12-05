@@ -107,3 +107,19 @@ footer .fine{font-size:14px}
 .hero h1{margin:5px 0 0}
 .hero-sub{margin:6px 0 0}
 @media(max-width:760px){.hero{padding:16px 0 18px}}
+
+/* Menú de respaldo disponible antes de cargar el CMS. */
+.nav .fallback-details{display:block}
+.nav .fallback-details>summary{position:absolute;right:0;top:0;list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:center;width:32px;height:40px;color:var(--red);border-radius:4px}
+.nav .fallback-item>.menu-line{padding-right:36px}
+.nav .fallback-details>summary::-webkit-details-marker{display:none}
+.nav .fallback-details[open]>summary{transform:rotate(180deg)}
+.nav .fallback-details:not([open])>.submenu-panel{display:none}
+.nav .fallback-details>summary:focus-visible{outline:3px solid #1b6d9b;outline-offset:2px}
+@media(min-width:761px){
+ .nav.hierarchical-nav>.menu-item>.fallback-details>.submenu-panel{position:absolute;top:100%;left:0;z-index:20;min-width:240px;max-width:min(340px,calc(100vw - 24px));box-shadow:0 5px 16px #0002}
+}
+@media(max-width:760px){
+ .nav .fallback-details>summary{width:44px;height:44px}
+ .nav .fallback-item>.menu-line{padding-right:48px}
+}
