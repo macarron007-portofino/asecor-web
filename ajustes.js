@@ -1,4 +1,5 @@
 (async function(){
+ await window.AsecorI18n.ready;
  const A=window.AsecorMedia;
  try{
   const data=window.AsecorI18n.local(await A.json('content/ajustes.json'));
