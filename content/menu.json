@@ -1,0 +1,82 @@
+[
+  {
+    "id": "inicio",
+    "titulo": "Inicio",
+    "destino": "index.html",
+    "padre": "",
+    "orden": 10,
+    "visible": true
+  },
+  {
+    "id": "asociacion",
+    "titulo": "La asociación",
+    "destino": "asociacion.html",
+    "padre": "",
+    "orden": 20,
+    "visible": true
+  },
+  {
+    "id": "historia",
+    "titulo": "Historia",
+    "destino": "historia.html",
+    "padre": "asociacion",
+    "orden": 30,
+    "visible": true
+  },
+  {
+    "id": "resultados",
+    "titulo": "Resultados",
+    "destino": "resultados.html",
+    "padre": "asociacion",
+    "orden": 40,
+    "visible": true
+  },
+  {
+    "id": "documentacion",
+    "titulo": "Documentación",
+    "destino": "documentacion.html",
+    "padre": "asociacion",
+    "orden": 50,
+    "visible": true
+  },
+  {
+    "id": "agentes-de-salud",
+    "titulo": "Agentes de Salud",
+    "destino": "agentes-de-salud.html",
+    "padre": "",
+    "orden": 60,
+    "visible": true
+  },
+  {
+    "id": "educacion-sanitaria",
+    "titulo": "Educación sanitaria",
+    "destino": "educacion-sanitaria.html",
+    "padre": "",
+    "orden": 70,
+    "visible": true
+  },
+  {
+    "id": "apoyo-psicologico",
+    "titulo": "Apoyo psicológico",
+    "destino": "apoyo-psicologico.html",
+    "padre": "",
+    "orden": 80,
+    "visible": true
+  },
+  {
+    "id": "voluntariado",
+    "titulo": "Voluntariado",
+    "destino": "voluntariado.html",
+    "padre": "",
+    "orden": 90,
+    "visible": true
+  },
+  {
+    "id": "actualidad",
+    "titulo": "Actualidad y agenda",
+    "destino": "actualidad.html",
+    "padre": "",
+    "orden": 100,
+    "visible": true
+  }
+]
