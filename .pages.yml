@@ -230,3 +230,74 @@ content:
       - name: imagen
         label: Imagen destacada
         type: image
+
+  - name: actualidad
+    label: "Noticias, actividades y agenda"
+    type: file
+    path: content/actualidad.json
+    format: json
+    list: true
+    fields:
+      - name: tipo
+        label: Tipo
+        type: select
+        required: true
+        options:
+          values:
+            - name: noticia
+              label: Noticia
+            - name: actividad
+              label: Actividad
+            - name: agenda
+              label: Agenda
+      - name: titulo
+        label: Título
+        type: string
+        required: true
+      - name: fecha
+        label: Fecha (AAAA-MM-DD)
+        type: string
+        required: true
+        pattern:
+          regex: '^\\d{4}-\\d{2}-\\d{2}$'
+          message: 'Introduce una fecha con formato AAAA-MM-DD.'
+      - name: texto
+        label: Contenido
+        type: rich-text
+      - name: imagen
+        label: Imagen
+        type: image
+      - name: publicada
+        label: Publicada
+        type: boolean
+
+  - name: descargas
+    label: "Documentos descargables"
+    type: file
+    path: content/descargas.json
+    format: json
+    list: true
+    fields:
+      - name: titulo
+        label: Título
+        type: string
+        required: true
+      - name: archivo
+        label: PDF
+        type: file
+        required: true
+      - name: publicada
+        label: Publicado
+        type: boolean
+  - name: ajustes_generales
+    label: "Configuración general"
+    type: file
+    path: content/ajustes.json
+    format: json
+    fields:
+      - name: nombre
+        label: Nombre corto de la asociación
+        type: string
+      - name: descripcion
+        label: Nombre completo
+        type: string
