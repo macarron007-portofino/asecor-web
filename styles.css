@@ -127,5 +127,5 @@ footer .fine{font-size:14px}
 /* Identidad del Hospital 12 de Octubre, discreta en el pie de página. */
 footer .container{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:24px;align-items:start}
 footer .container>:not(.footer-hospital-logo){grid-column:1;min-width:0}
-.footer-hospital-logo{grid-column:2;grid-row:1/span 4;align-self:center;justify-self:end;width:250px;max-width:100%;height:auto;display:block}
+.footer-hospital-logo{background-color:#fff;grid-column:2;grid-row:1/span 4;align-self:center;justify-self:end;width:250px;max-width:100%;height:auto;display:block}
 @media(max-width:760px){footer .container{grid-template-columns:minmax(0,1fr);row-gap:4px}.footer-hospital-logo{grid-column:1;grid-row:auto;order:1;width:190px;margin-top:6px}}
