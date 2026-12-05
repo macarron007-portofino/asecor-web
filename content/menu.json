@@ -5,7 +5,11 @@
     "destino": "index.html",
     "padre": "",
     "orden": 10,
-    "visible": true
+    "visible": true,
+    "titulo_ca": "Inici",
+    "titulo_eu": "Hasiera",
+    "titulo_gl": "Inicio",
+    "titulo_va": "Inici"
   },
   {
     "id": "asociacion",
@@ -13,7 +17,11 @@
     "destino": "asociacion.html",
     "padre": "",
     "orden": 20,
-    "visible": true
+    "visible": true,
+    "titulo_ca": "L’associació",
+    "titulo_eu": "Elkartea",
+    "titulo_gl": "A asociación",
+    "titulo_va": "L’associació"
   },
   {
     "id": "historia",
@@ -21,7 +29,11 @@
     "destino": "historia.html",
     "padre": "asociacion",
     "orden": 30,
-    "visible": true
+    "visible": true,
+    "titulo_ca": "Història",
+    "titulo_eu": "Historia",
+    "titulo_gl": "Historia",
+    "titulo_va": "Història"
   },
   {
     "id": "resultados",
@@ -29,7 +41,11 @@
     "destino": "resultados.html",
     "padre": "asociacion",
     "orden": 40,
-    "visible": true
+    "visible": true,
+    "titulo_ca": "Resultats",
+    "titulo_eu": "Emaitzak",
+    "titulo_gl": "Resultados",
+    "titulo_va": "Resultats"
   },
   {
     "id": "documentacion",
@@ -37,7 +53,11 @@
     "destino": "documentacion.html",
     "padre": "asociacion",
     "orden": 50,
-    "visible": true
+    "visible": true,
+    "titulo_ca": "Documentació",
+    "titulo_eu": "Dokumentazioa",
+    "titulo_gl": "Documentación",
+    "titulo_va": "Documentació"
   },
   {
     "id": "agentes-de-salud",
@@ -45,7 +65,11 @@
     "destino": "agentes-de-salud.html",
     "padre": "",
     "orden": 60,
-    "visible": true
+    "visible": true,
+    "titulo_ca": "Agents de Salut",
+    "titulo_eu": "Osasun-eragileak",
+    "titulo_gl": "Axentes de Saúde",
+    "titulo_va": "Agents de Salut"
   },
   {
     "id": "educacion-sanitaria",
@@ -53,7 +77,11 @@
     "destino": "educacion-sanitaria.html",
     "padre": "",
     "orden": 70,
-    "visible": true
+    "visible": true,
+    "titulo_ca": "Educació sanitària",
+    "titulo_eu": "Osasun-hezkuntza",
+    "titulo_gl": "Educación sanitaria",
+    "titulo_va": "Educació sanitària"
   },
   {
     "id": "apoyo-psicologico",
@@ -61,7 +89,11 @@
     "destino": "apoyo-psicologico.html",
     "padre": "",
     "orden": 80,
-    "visible": true
+    "visible": true,
+    "titulo_ca": "Suport psicològic",
+    "titulo_eu": "Laguntza psikologikoa",
+    "titulo_gl": "Apoio psicolóxico",
+    "titulo_va": "Suport psicològic"
   },
   {
     "id": "voluntariado",
@@ -69,7 +101,11 @@
     "destino": "voluntariado.html",
     "padre": "",
     "orden": 90,
-    "visible": true
+    "visible": true,
+    "titulo_ca": "Voluntariat",
+    "titulo_eu": "Boluntariotza",
+    "titulo_gl": "Voluntariado",
+    "titulo_va": "Voluntariat"
   },
   {
     "id": "actualidad",
@@ -77,6 +113,10 @@
     "destino": "actualidad.html",
     "padre": "",
     "orden": 100,
-    "visible": true
+    "visible": true,
+    "titulo_ca": "Actualitat i agenda",
+    "titulo_eu": "Albisteak eta agenda",
+    "titulo_gl": "Actualidade e axenda",
+    "titulo_va": "Actualitat i agenda"
   }
 ]
