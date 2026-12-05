@@ -7,13 +7,15 @@
   const page=article.dataset.page;
   if(!/^[a-z0-9-]+$/.test(page))return;
   try {
-    const data=await A.json('content/originales/'+page+'.json');
+    const data=window.AsecorI18n.local(await A.json('content/originales/'+page+'.json'));
     if(typeof data.texto!=='string')return;
     const root=A.render(data.texto);
     if(page!=='historia')A.featured(root,data);
     if(typeof data.titulo==='string'&&data.titulo.trim()){
       const h=document.querySelector('.hero h1');
       if(h)h.textContent=data.titulo;
+      if(window.AsecorI18n.lang!=='es')document.title=data.titulo+' | ASECOR';
+      const meta=document.querySelector('meta[name=description]');if(meta&&window.AsecorI18n.lang!=='es')meta.content=data.titulo+' | ASECOR';
     }
     article.replaceChildren(root);
     if(cards)article.append(cards);
