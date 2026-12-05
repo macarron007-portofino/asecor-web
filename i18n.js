@@ -5,16 +5,23 @@ const labels={"es":["Contacto","Menú","Navegación principal","Submenú de ","D
 const names={es:'Español',ca:'Català',eu:'Euskara',gl:'Galego',va:'Valencià'};
 const tags={es:'es',ca:'ca',eu:'eu',gl:'gl',va:'ca-valencia'};
 const requested=new URLSearchParams(location.search).get('lang');
-const lang=Object.hasOwn(names,requested)?requested:'es';
+let lang='es';
+let enabled=['es'];
+function enabledLanguages(config){return Object.keys(names).filter(code=>code==='es'||config?.['idioma_'+code]!==false);}
+
 const t=s=>{const i=labels.es.indexOf(s);return i<0?s:labels[lang][i];};
 const local=(record)=>{if(!record||lang==='es')return record;const copy={...record};for(const key of ['titulo','texto','resumen','descripcion']){const value=record[key+'_'+lang];if(typeof value==='string'&&value.trim())copy[key]=value;}return copy;};
 function href(value,language=lang){const u=new URL(value,location.href);if(u.origin!==location.origin||(!u.pathname.endsWith('.html')&&!u.pathname.endsWith('/')))return value;if(language==='es')u.searchParams.delete('lang');else u.searchParams.set('lang',language);return value.startsWith('#')?value:u.href;}
-document.documentElement.lang=tags[lang];
-window.AsecorI18n={lang,locale:tags[lang],t,local,href};
+window.AsecorI18n={get lang(){return lang;},get locale(){return tags[lang];},t,local,href};
+window.AsecorI18n.ready=(async function(){
+ try{const response=await fetch('content/ajustes.json',{cache:'no-cache'});if(!response.ok)throw Error('Configuración no disponible');const config=await response.json();if(!config||typeof config!=='object'||Array.isArray(config))throw Error('Configuración inválida');enabled=enabledLanguages(config);}catch(error){console.warn('No se pudo comprobar los idiomas activos; se utiliza español.',error);}
+ lang=enabled.includes(requested)?requested:'es';
+ if(requested!==null&&requested!==lang){const url=new URL(location.href);url.searchParams.delete('lang');history.replaceState(history.state,'',url.href);}
+ document.documentElement.lang=tags[lang];
 const top=document.querySelector('.top');
 if(top){
  const selector=document.createElement('nav');selector.className='language-selector';selector.setAttribute('aria-label','Idiomas / Languages');
- for(const [code,name] of Object.entries(names)){const a=document.createElement('a');a.href=href(location.href,code);a.textContent=code.toUpperCase();a.lang=tags[code];a.hreflang=tags[code];a.title=name;a.setAttribute('aria-label',name);if(code===lang)a.setAttribute('aria-current','true');selector.append(a);}
+ for(const [code,name] of Object.entries(names)){if(!enabled.includes(code))continue;const a=document.createElement('a');a.href=href(location.href,code);a.textContent=code.toUpperCase();a.lang=tags[code];a.hreflang=tags[code];a.title=name;a.setAttribute('aria-label',name);if(code===lang)a.setAttribute('aria-current','true');selector.append(a);}
  const button=document.getElementById('menu-button');const group=document.createElement('div');group.className='header-actions';top.append(group);group.append(selector);if(button)group.append(button);
 }
 for(const el of document.querySelectorAll('.skip-link,.menu-button,.hero h1,.hero-sub,.hero .eyebrow,footer .fine,#actualidad>p,#contenido>p')){const s=el.textContent.trim();el.textContent=s==='ASECOR · Desde 1988'?'ASECOR · '+t('Desde 1988'):t(s);}
@@ -23,4 +30,5 @@ const menuLabels=[{"id":"inicio","titulo":"Inicio","destino":"index.html","padre
 for(const a of document.querySelectorAll('a[href]')){if(a.closest('.language-selector'))continue;const raw=a.getAttribute('href');const match=menuLabels.find(x=>raw.split('?')[0]===x.destino);if(match&&!a.closest('.identity')&&(a.closest('#nav')||a.closest('.cards')))a.textContent=local(match).titulo;a.href=href(raw);}
 for(const a of document.querySelectorAll('.fallback-details summary'))a.setAttribute('aria-label',t('Submenú de ')+local(menuLabels[1]).titulo);
 const title=document.querySelector('.hero h1');if(title&&lang!=='es'){document.title=title.textContent+' | ASECOR';const meta=document.querySelector('meta[name=description]');if(meta)meta.content=title.textContent+' | ASECOR';}
+})();
 })();

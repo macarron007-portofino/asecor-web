@@ -4,5 +4,9 @@
   "descripcion_ca": "Associació de Malalts del Cor Hospital 12 de Octubre",
   "descripcion_eu": "12 de Octubre Ospitaleko Bihotzeko Gaixoen Elkartea",
   "descripcion_gl": "Asociación de Enfermos do Corazón Hospital 12 de Octubre",
-  "descripcion_va": "Associació de Malalts del Cor Hospital 12 de Octubre"
+  "descripcion_va": "Associació de Malalts del Cor Hospital 12 de Octubre",
+  "idioma_ca": true,
+  "idioma_eu": true,
+  "idioma_gl": true,
+  "idioma_va": true
 }

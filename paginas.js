@@ -1,4 +1,5 @@
 (async function () {
+ await window.AsecorI18n.ready;
   const A=window.AsecorMedia;
   const id=A.slug(new URLSearchParams(location.search).get('id'));
   const root=document.getElementById('contenido');
