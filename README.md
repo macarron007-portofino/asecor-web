@@ -25,3 +25,9 @@ Mantener las rutas relativas; comprobar el dominio y HTTPS desde Settings > Page
 La fecha del pie utiliza Last-Modified de los JSON publicados, cuando el servidor facilita esa cabecera; no representa la fecha del último commit.
 
 Pruebas unitarias: `node tests/cms.test.cjs` (sin dependencias). Las pruebas usan un DOM simulado; no sustituyen las pruebas de navegador.
+
+## Nuevas secciones
+- `content/actualidad.json`: noticias, actividades y agenda.
+- `content/descargas.json`: documentos PDF públicos.
+- `content/ajustes.json`: identificación general de la asociación.
+Las listas comienzan vacías, sin inventar contenido institucional. Las páginas originales y sus campos se conservan.

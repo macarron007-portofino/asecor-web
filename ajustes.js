@@ -1,0 +1,19 @@
+(async function(){
+ const A=window.AsecorMedia;
+ try{
+  const data=await A.json('content/ajustes.json');
+  if(typeof data.nombre==='string'&&data.nombre.trim())document.querySelectorAll('.identity strong,footer strong').forEach(el=>el.textContent=data.nombre);
+  if(typeof data.descripcion==='string'&&data.descripcion.trim()){const el=document.querySelector('.identity small');if(el)el.textContent=data.descripcion;}
+ }catch(e){console.warn('Configuración general no disponible',e);}
+ const root=document.getElementById('descargas');
+ if(!root)return;
+ try{
+  const items=await A.json('content/descargas.json'),list=document.createElement('ul');
+  if(Array.isArray(items))for(const item of items){
+   if(item?.publicada!==true||typeof item.titulo!=='string')continue;
+   const href=A.asset(item.archivo,'pdf');if(!href)continue;
+   const li=document.createElement('li'),a=document.createElement('a');a.href=href;a.textContent=item.titulo+' (PDF)';li.append(a);list.append(li);
+  }
+  if(list.children.length){const h=document.createElement('h2');h.textContent='Documentos descargables';root.append(h,list);}
+ }catch(e){console.warn('Documentos no disponibles',e);}
+})();

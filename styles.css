@@ -58,3 +58,5 @@ footer .fine{font-size:14px}
  .nav{gap:2px;padding-bottom:14px}.nav a{min-height:44px;font-size:16px}.hero{padding:32px 0 36px}.content{padding-top:26px;padding-bottom:40px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.actualidad-item{padding:18px 0;border-bottom:1px solid var(--line)}.actualidad-item h3{margin:0 0 4px}.actualidad-item time{display:block;color:#655b5f;font-size:14px;margin-bottom:12px}
