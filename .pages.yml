@@ -55,45 +55,45 @@ content:
         label: 'Título (ES)'
         type: string
         required: true
-      - name: titulo_ca
-        label: 'Título (CA)'
-        type: string
-      - name: titulo_eu
-        label: 'Título (EU)'
-        type: string
-      - name: titulo_gl
-        label: 'Título (GL)'
-        type: string
-      - name: titulo_va
-        label: 'Título (VA)'
-        type: string
       - name: resumen
         label: 'Resumen (ES)'
-        type: text
-      - name: resumen_ca
-        label: 'Resumen (CA)'
-        type: text
-      - name: resumen_eu
-        label: 'Resumen (EU)'
-        type: text
-      - name: resumen_gl
-        label: 'Resumen (GL)'
-        type: text
-      - name: resumen_va
-        label: 'Resumen (VA)'
         type: text
       - name: texto
         label: 'Texto principal (ES)'
         type: rich-text
+      - name: titulo_ca
+        label: 'Título (CA)'
+        type: string
+      - name: resumen_ca
+        label: 'Resumen (CA)'
+        type: text
       - name: texto_ca
         label: 'Texto principal (CA)'
         type: rich-text
+      - name: titulo_eu
+        label: 'Título (EU)'
+        type: string
+      - name: resumen_eu
+        label: 'Resumen (EU)'
+        type: text
       - name: texto_eu
         label: 'Texto principal (EU)'
         type: rich-text
+      - name: titulo_gl
+        label: 'Título (GL)'
+        type: string
+      - name: resumen_gl
+        label: 'Resumen (GL)'
+        type: text
       - name: texto_gl
         label: 'Texto principal (GL)'
         type: rich-text
+      - name: titulo_va
+        label: 'Título (VA)'
+        type: string
+      - name: resumen_va
+        label: 'Resumen (VA)'
+        type: text
       - name: texto_va
         label: 'Texto principal (VA)'
         type: rich-text
@@ -130,18 +130,33 @@ content:
         label: 'Título (ES)'
         type: string
         required: true
+      - name: texto
+        label: 'Contenido (ES)'
+        type: rich-text
       - name: titulo_ca
         label: 'Título (CA)'
         type: string
+      - name: texto_ca
+        label: 'Contenido (CA)'
+        type: rich-text
       - name: titulo_eu
         label: 'Título (EU)'
         type: string
+      - name: texto_eu
+        label: 'Contenido (EU)'
+        type: rich-text
       - name: titulo_gl
         label: 'Título (GL)'
         type: string
+      - name: texto_gl
+        label: 'Contenido (GL)'
+        type: rich-text
       - name: titulo_va
         label: 'Título (VA)'
         type: string
+      - name: texto_va
+        label: 'Contenido (VA)'
+        type: rich-text
       - name: fecha
         label: Fecha (AAAA-MM-DD)
         type: string
@@ -149,21 +164,6 @@ content:
         pattern:
           regex: '^\\d{4}-\\d{2}-\\d{2}$'
           message: 'Introduce una fecha con formato AAAA-MM-DD.'
-      - name: texto
-        label: 'Contenido (ES)'
-        type: rich-text
-      - name: texto_ca
-        label: 'Contenido (CA)'
-        type: rich-text
-      - name: texto_eu
-        label: 'Contenido (EU)'
-        type: rich-text
-      - name: texto_gl
-        label: 'Contenido (GL)'
-        type: rich-text
-      - name: texto_va
-        label: 'Contenido (VA)'
-        type: rich-text
       - name: imagen
         label: Imagen
         type: image
@@ -217,28 +217,27 @@ content:
       - name: descripcion_ca
         label: 'Nombre completo (CA)'
         type: string
-      - name: descripcion_eu
-        label: 'Nombre completo (EU)'
-        type: string
-      - name: descripcion_gl
-        label: 'Nombre completo (GL)'
-        type: string
-      - name: descripcion_va
-        label: 'Nombre completo (VA)'
-        type: string
-
       - name: idioma_ca
         label: 'Mostrar idioma Catalán (CA)'
         type: boolean
         description: 'Al desactivar, se oculta en la web y se conservan todos los campos de traducción.'
+      - name: descripcion_eu
+        label: 'Nombre completo (EU)'
+        type: string
       - name: idioma_eu
         label: 'Mostrar idioma Euskera (EU)'
         type: boolean
         description: 'Al desactivar, se oculta en la web y se conservan todos los campos de traducción.'
+      - name: descripcion_gl
+        label: 'Nombre completo (GL)'
+        type: string
       - name: idioma_gl
         label: 'Mostrar idioma Gallego (GL)'
         type: boolean
         description: 'Al desactivar, se oculta en la web y se conservan todos los campos de traducción.'
+      - name: descripcion_va
+        label: 'Nombre completo (VA)'
+        type: string
       - name: idioma_va
         label: 'Mostrar idioma Valenciano (VA)'
         type: boolean
@@ -301,30 +300,30 @@ content:
       - name: titulo
         label: 'Título (ES)'
         type: string
-      - name: titulo_ca
-        label: 'Título (CA)'
-        type: string
-      - name: titulo_eu
-        label: 'Título (EU)'
-        type: string
-      - name: titulo_gl
-        label: 'Título (GL)'
-        type: string
-      - name: titulo_va
-        label: 'Título (VA)'
-        type: string
       - name: texto
         label: 'Contenido (ES)'
         type: rich-text
+      - name: titulo_ca
+        label: 'Título (CA)'
+        type: string
       - name: texto_ca
         label: 'Contenido (CA)'
         type: rich-text
+      - name: titulo_eu
+        label: 'Título (EU)'
+        type: string
       - name: texto_eu
         label: 'Contenido (EU)'
         type: rich-text
+      - name: titulo_gl
+        label: 'Título (GL)'
+        type: string
       - name: texto_gl
         label: 'Contenido (GL)'
         type: rich-text
+      - name: titulo_va
+        label: 'Título (VA)'
+        type: string
       - name: texto_va
         label: 'Contenido (VA)'
         type: rich-text
@@ -341,30 +340,30 @@ content:
       - name: titulo
         label: 'Título (ES)'
         type: string
-      - name: titulo_ca
-        label: 'Título (CA)'
-        type: string
-      - name: titulo_eu
-        label: 'Título (EU)'
-        type: string
-      - name: titulo_gl
-        label: 'Título (GL)'
-        type: string
-      - name: titulo_va
-        label: 'Título (VA)'
-        type: string
       - name: texto
         label: 'Contenido (ES)'
         type: rich-text
+      - name: titulo_ca
+        label: 'Título (CA)'
+        type: string
       - name: texto_ca
         label: 'Contenido (CA)'
         type: rich-text
+      - name: titulo_eu
+        label: 'Título (EU)'
+        type: string
       - name: texto_eu
         label: 'Contenido (EU)'
         type: rich-text
+      - name: titulo_gl
+        label: 'Título (GL)'
+        type: string
       - name: texto_gl
         label: 'Contenido (GL)'
         type: rich-text
+      - name: titulo_va
+        label: 'Título (VA)'
+        type: string
       - name: texto_va
         label: 'Contenido (VA)'
         type: rich-text
@@ -381,30 +380,30 @@ content:
       - name: titulo
         label: 'Título (ES)'
         type: string
-      - name: titulo_ca
-        label: 'Título (CA)'
-        type: string
-      - name: titulo_eu
-        label: 'Título (EU)'
-        type: string
-      - name: titulo_gl
-        label: 'Título (GL)'
-        type: string
-      - name: titulo_va
-        label: 'Título (VA)'
-        type: string
       - name: texto
         label: 'Contenido (ES)'
         type: rich-text
+      - name: titulo_ca
+        label: 'Título (CA)'
+        type: string
       - name: texto_ca
         label: 'Contenido (CA)'
         type: rich-text
+      - name: titulo_eu
+        label: 'Título (EU)'
+        type: string
       - name: texto_eu
         label: 'Contenido (EU)'
         type: rich-text
+      - name: titulo_gl
+        label: 'Título (GL)'
+        type: string
       - name: texto_gl
         label: 'Contenido (GL)'
         type: rich-text
+      - name: titulo_va
+        label: 'Título (VA)'
+        type: string
       - name: texto_va
         label: 'Contenido (VA)'
         type: rich-text
@@ -421,30 +420,30 @@ content:
       - name: titulo
         label: 'Título (ES)'
         type: string
-      - name: titulo_ca
-        label: 'Título (CA)'
-        type: string
-      - name: titulo_eu
-        label: 'Título (EU)'
-        type: string
-      - name: titulo_gl
-        label: 'Título (GL)'
-        type: string
-      - name: titulo_va
-        label: 'Título (VA)'
-        type: string
       - name: texto
         label: 'Contenido (ES)'
         type: rich-text
+      - name: titulo_ca
+        label: 'Título (CA)'
+        type: string
       - name: texto_ca
         label: 'Contenido (CA)'
         type: rich-text
+      - name: titulo_eu
+        label: 'Título (EU)'
+        type: string
       - name: texto_eu
         label: 'Contenido (EU)'
         type: rich-text
+      - name: titulo_gl
+        label: 'Título (GL)'
+        type: string
       - name: texto_gl
         label: 'Contenido (GL)'
         type: rich-text
+      - name: titulo_va
+        label: 'Título (VA)'
+        type: string
       - name: texto_va
         label: 'Contenido (VA)'
         type: rich-text
@@ -461,30 +460,30 @@ content:
       - name: titulo
         label: 'Título (ES)'
         type: string
-      - name: titulo_ca
-        label: 'Título (CA)'
-        type: string
-      - name: titulo_eu
-        label: 'Título (EU)'
-        type: string
-      - name: titulo_gl
-        label: 'Título (GL)'
-        type: string
-      - name: titulo_va
-        label: 'Título (VA)'
-        type: string
       - name: texto
         label: 'Contenido (ES)'
         type: rich-text
+      - name: titulo_ca
+        label: 'Título (CA)'
+        type: string
       - name: texto_ca
         label: 'Contenido (CA)'
         type: rich-text
+      - name: titulo_eu
+        label: 'Título (EU)'
+        type: string
       - name: texto_eu
         label: 'Contenido (EU)'
         type: rich-text
+      - name: titulo_gl
+        label: 'Título (GL)'
+        type: string
       - name: texto_gl
         label: 'Contenido (GL)'
         type: rich-text
+      - name: titulo_va
+        label: 'Título (VA)'
+        type: string
       - name: texto_va
         label: 'Contenido (VA)'
         type: rich-text
@@ -501,30 +500,30 @@ content:
       - name: titulo
         label: 'Título (ES)'
         type: string
-      - name: titulo_ca
-        label: 'Título (CA)'
-        type: string
-      - name: titulo_eu
-        label: 'Título (EU)'
-        type: string
-      - name: titulo_gl
-        label: 'Título (GL)'
-        type: string
-      - name: titulo_va
-        label: 'Título (VA)'
-        type: string
       - name: texto
         label: 'Contenido (ES)'
         type: rich-text
+      - name: titulo_ca
+        label: 'Título (CA)'
+        type: string
       - name: texto_ca
         label: 'Contenido (CA)'
         type: rich-text
+      - name: titulo_eu
+        label: 'Título (EU)'
+        type: string
       - name: texto_eu
         label: 'Contenido (EU)'
         type: rich-text
+      - name: titulo_gl
+        label: 'Título (GL)'
+        type: string
       - name: texto_gl
         label: 'Contenido (GL)'
         type: rich-text
+      - name: titulo_va
+        label: 'Título (VA)'
+        type: string
       - name: texto_va
         label: 'Contenido (VA)'
         type: rich-text
@@ -541,30 +540,30 @@ content:
       - name: titulo
         label: 'Título (ES)'
         type: string
-      - name: titulo_ca
-        label: 'Título (CA)'
-        type: string
-      - name: titulo_eu
-        label: 'Título (EU)'
-        type: string
-      - name: titulo_gl
-        label: 'Título (GL)'
-        type: string
-      - name: titulo_va
-        label: 'Título (VA)'
-        type: string
       - name: texto
         label: 'Contenido (ES)'
         type: rich-text
+      - name: titulo_ca
+        label: 'Título (CA)'
+        type: string
       - name: texto_ca
         label: 'Contenido (CA)'
         type: rich-text
+      - name: titulo_eu
+        label: 'Título (EU)'
+        type: string
       - name: texto_eu
         label: 'Contenido (EU)'
         type: rich-text
+      - name: titulo_gl
+        label: 'Título (GL)'
+        type: string
       - name: texto_gl
         label: 'Contenido (GL)'
         type: rich-text
+      - name: titulo_va
+        label: 'Título (VA)'
+        type: string
       - name: texto_va
         label: 'Contenido (VA)'
         type: rich-text
@@ -581,30 +580,30 @@ content:
       - name: titulo
         label: 'Título (ES)'
         type: string
-      - name: titulo_ca
-        label: 'Título (CA)'
-        type: string
-      - name: titulo_eu
-        label: 'Título (EU)'
-        type: string
-      - name: titulo_gl
-        label: 'Título (GL)'
-        type: string
-      - name: titulo_va
-        label: 'Título (VA)'
-        type: string
       - name: texto
         label: 'Contenido (ES)'
         type: rich-text
+      - name: titulo_ca
+        label: 'Título (CA)'
+        type: string
       - name: texto_ca
         label: 'Contenido (CA)'
         type: rich-text
+      - name: titulo_eu
+        label: 'Título (EU)'
+        type: string
       - name: texto_eu
         label: 'Contenido (EU)'
         type: rich-text
+      - name: titulo_gl
+        label: 'Título (GL)'
+        type: string
       - name: texto_gl
         label: 'Contenido (GL)'
         type: rich-text
+      - name: titulo_va
+        label: 'Título (VA)'
+        type: string
       - name: texto_va
         label: 'Contenido (VA)'
         type: rich-text
@@ -621,30 +620,30 @@ content:
       - name: titulo
         label: 'Título (ES)'
         type: string
-      - name: titulo_ca
-        label: 'Título (CA)'
-        type: string
-      - name: titulo_eu
-        label: 'Título (EU)'
-        type: string
-      - name: titulo_gl
-        label: 'Título (GL)'
-        type: string
-      - name: titulo_va
-        label: 'Título (VA)'
-        type: string
       - name: texto
         label: 'Contenido (ES)'
         type: rich-text
+      - name: titulo_ca
+        label: 'Título (CA)'
+        type: string
       - name: texto_ca
         label: 'Contenido (CA)'
         type: rich-text
+      - name: titulo_eu
+        label: 'Título (EU)'
+        type: string
       - name: texto_eu
         label: 'Contenido (EU)'
         type: rich-text
+      - name: titulo_gl
+        label: 'Título (GL)'
+        type: string
       - name: texto_gl
         label: 'Contenido (GL)'
         type: rich-text
+      - name: titulo_va
+        label: 'Título (VA)'
+        type: string
       - name: texto_va
         label: 'Contenido (VA)'
         type: rich-text
@@ -661,30 +660,30 @@ content:
       - name: titulo
         label: 'Título (ES)'
         type: string
-      - name: titulo_ca
-        label: 'Título (CA)'
-        type: string
-      - name: titulo_eu
-        label: 'Título (EU)'
-        type: string
-      - name: titulo_gl
-        label: 'Título (GL)'
-        type: string
-      - name: titulo_va
-        label: 'Título (VA)'
-        type: string
       - name: texto
         label: 'Contenido (ES)'
         type: rich-text
+      - name: titulo_ca
+        label: 'Título (CA)'
+        type: string
       - name: texto_ca
         label: 'Contenido (CA)'
         type: rich-text
+      - name: titulo_eu
+        label: 'Título (EU)'
+        type: string
       - name: texto_eu
         label: 'Contenido (EU)'
         type: rich-text
+      - name: titulo_gl
+        label: 'Título (GL)'
+        type: string
       - name: texto_gl
         label: 'Contenido (GL)'
         type: rich-text
+      - name: titulo_va
+        label: 'Título (VA)'
+        type: string
       - name: texto_va
         label: 'Contenido (VA)'
         type: rich-text
@@ -701,30 +700,30 @@ content:
       - name: titulo
         label: 'Título (ES)'
         type: string
-      - name: titulo_ca
-        label: 'Título (CA)'
-        type: string
-      - name: titulo_eu
-        label: 'Título (EU)'
-        type: string
-      - name: titulo_gl
-        label: 'Título (GL)'
-        type: string
-      - name: titulo_va
-        label: 'Título (VA)'
-        type: string
       - name: texto
         label: 'Contenido (ES)'
         type: rich-text
+      - name: titulo_ca
+        label: 'Título (CA)'
+        type: string
       - name: texto_ca
         label: 'Contenido (CA)'
         type: rich-text
+      - name: titulo_eu
+        label: 'Título (EU)'
+        type: string
       - name: texto_eu
         label: 'Contenido (EU)'
         type: rich-text
+      - name: titulo_gl
+        label: 'Título (GL)'
+        type: string
       - name: texto_gl
         label: 'Contenido (GL)'
         type: rich-text
+      - name: titulo_va
+        label: 'Título (VA)'
+        type: string
       - name: texto_va
         label: 'Contenido (VA)'
         type: rich-text
@@ -741,30 +740,30 @@ content:
       - name: titulo
         label: 'Título (ES)'
         type: string
-      - name: titulo_ca
-        label: 'Título (CA)'
-        type: string
-      - name: titulo_eu
-        label: 'Título (EU)'
-        type: string
-      - name: titulo_gl
-        label: 'Título (GL)'
-        type: string
-      - name: titulo_va
-        label: 'Título (VA)'
-        type: string
       - name: texto
         label: 'Contenido (ES)'
         type: rich-text
+      - name: titulo_ca
+        label: 'Título (CA)'
+        type: string
       - name: texto_ca
         label: 'Contenido (CA)'
         type: rich-text
+      - name: titulo_eu
+        label: 'Título (EU)'
+        type: string
       - name: texto_eu
         label: 'Contenido (EU)'
         type: rich-text
+      - name: titulo_gl
+        label: 'Título (GL)'
+        type: string
       - name: texto_gl
         label: 'Contenido (GL)'
         type: rich-text
+      - name: titulo_va
+        label: 'Título (VA)'
+        type: string
       - name: texto_va
         label: 'Contenido (VA)'
         type: rich-text
@@ -781,30 +780,30 @@ content:
       - name: titulo
         label: 'Título (ES)'
         type: string
-      - name: titulo_ca
-        label: 'Título (CA)'
-        type: string
-      - name: titulo_eu
-        label: 'Título (EU)'
-        type: string
-      - name: titulo_gl
-        label: 'Título (GL)'
-        type: string
-      - name: titulo_va
-        label: 'Título (VA)'
-        type: string
       - name: texto
         label: 'Contenido (ES)'
         type: rich-text
+      - name: titulo_ca
+        label: 'Título (CA)'
+        type: string
       - name: texto_ca
         label: 'Contenido (CA)'
         type: rich-text
+      - name: titulo_eu
+        label: 'Título (EU)'
+        type: string
       - name: texto_eu
         label: 'Contenido (EU)'
         type: rich-text
+      - name: titulo_gl
+        label: 'Título (GL)'
+        type: string
       - name: texto_gl
         label: 'Contenido (GL)'
         type: rich-text
+      - name: titulo_va
+        label: 'Título (VA)'
+        type: string
       - name: texto_va
         label: 'Contenido (VA)'
         type: rich-text
@@ -821,30 +820,30 @@ content:
       - name: titulo
         label: 'Título (ES)'
         type: string
-      - name: titulo_ca
-        label: 'Título (CA)'
-        type: string
-      - name: titulo_eu
-        label: 'Título (EU)'
-        type: string
-      - name: titulo_gl
-        label: 'Título (GL)'
-        type: string
-      - name: titulo_va
-        label: 'Título (VA)'
-        type: string
       - name: texto
         label: 'Contenido (ES)'
         type: rich-text
+      - name: titulo_ca
+        label: 'Título (CA)'
+        type: string
       - name: texto_ca
         label: 'Contenido (CA)'
         type: rich-text
+      - name: titulo_eu
+        label: 'Título (EU)'
+        type: string
       - name: texto_eu
         label: 'Contenido (EU)'
         type: rich-text
+      - name: titulo_gl
+        label: 'Título (GL)'
+        type: string
       - name: texto_gl
         label: 'Contenido (GL)'
         type: rich-text
+      - name: titulo_va
+        label: 'Título (VA)'
+        type: string
       - name: texto_va
         label: 'Contenido (VA)'
         type: rich-text
@@ -861,30 +860,30 @@ content:
       - name: titulo
         label: 'Título (ES)'
         type: string
-      - name: titulo_ca
-        label: 'Título (CA)'
-        type: string
-      - name: titulo_eu
-        label: 'Título (EU)'
-        type: string
-      - name: titulo_gl
-        label: 'Título (GL)'
-        type: string
-      - name: titulo_va
-        label: 'Título (VA)'
-        type: string
       - name: texto
         label: 'Contenido (ES)'
         type: rich-text
+      - name: titulo_ca
+        label: 'Título (CA)'
+        type: string
       - name: texto_ca
         label: 'Contenido (CA)'
         type: rich-text
+      - name: titulo_eu
+        label: 'Título (EU)'
+        type: string
       - name: texto_eu
         label: 'Contenido (EU)'
         type: rich-text
+      - name: titulo_gl
+        label: 'Título (GL)'
+        type: string
       - name: texto_gl
         label: 'Contenido (GL)'
         type: rich-text
+      - name: titulo_va
+        label: 'Título (VA)'
+        type: string
       - name: texto_va
         label: 'Contenido (VA)'
         type: rich-text
@@ -901,30 +900,30 @@ content:
       - name: titulo
         label: 'Título (ES)'
         type: string
-      - name: titulo_ca
-        label: 'Título (CA)'
-        type: string
-      - name: titulo_eu
-        label: 'Título (EU)'
-        type: string
-      - name: titulo_gl
-        label: 'Título (GL)'
-        type: string
-      - name: titulo_va
-        label: 'Título (VA)'
-        type: string
       - name: texto
         label: 'Contenido (ES)'
         type: rich-text
+      - name: titulo_ca
+        label: 'Título (CA)'
+        type: string
       - name: texto_ca
         label: 'Contenido (CA)'
         type: rich-text
+      - name: titulo_eu
+        label: 'Título (EU)'
+        type: string
       - name: texto_eu
         label: 'Contenido (EU)'
         type: rich-text
+      - name: titulo_gl
+        label: 'Título (GL)'
+        type: string
       - name: texto_gl
         label: 'Contenido (GL)'
         type: rich-text
+      - name: titulo_va
+        label: 'Título (VA)'
+        type: string
       - name: texto_va
         label: 'Contenido (VA)'
         type: rich-text
@@ -941,30 +940,30 @@ content:
       - name: titulo
         label: 'Título (ES)'
         type: string
-      - name: titulo_ca
-        label: 'Título (CA)'
-        type: string
-      - name: titulo_eu
-        label: 'Título (EU)'
-        type: string
-      - name: titulo_gl
-        label: 'Título (GL)'
-        type: string
-      - name: titulo_va
-        label: 'Título (VA)'
-        type: string
       - name: texto
         label: 'Contenido (ES)'
         type: rich-text
+      - name: titulo_ca
+        label: 'Título (CA)'
+        type: string
       - name: texto_ca
         label: 'Contenido (CA)'
         type: rich-text
+      - name: titulo_eu
+        label: 'Título (EU)'
+        type: string
       - name: texto_eu
         label: 'Contenido (EU)'
         type: rich-text
+      - name: titulo_gl
+        label: 'Título (GL)'
+        type: string
       - name: texto_gl
         label: 'Contenido (GL)'
         type: rich-text
+      - name: titulo_va
+        label: 'Título (VA)'
+        type: string
       - name: texto_va
         label: 'Contenido (VA)'
         type: rich-text
@@ -981,30 +980,30 @@ content:
       - name: titulo
         label: 'Título (ES)'
         type: string
-      - name: titulo_ca
-        label: 'Título (CA)'
-        type: string
-      - name: titulo_eu
-        label: 'Título (EU)'
-        type: string
-      - name: titulo_gl
-        label: 'Título (GL)'
-        type: string
-      - name: titulo_va
-        label: 'Título (VA)'
-        type: string
       - name: texto
         label: 'Contenido (ES)'
         type: rich-text
+      - name: titulo_ca
+        label: 'Título (CA)'
+        type: string
       - name: texto_ca
         label: 'Contenido (CA)'
         type: rich-text
+      - name: titulo_eu
+        label: 'Título (EU)'
+        type: string
       - name: texto_eu
         label: 'Contenido (EU)'
         type: rich-text
+      - name: titulo_gl
+        label: 'Título (GL)'
+        type: string
       - name: texto_gl
         label: 'Contenido (GL)'
         type: rich-text
+      - name: titulo_va
+        label: 'Título (VA)'
+        type: string
       - name: texto_va
         label: 'Contenido (VA)'
         type: rich-text
@@ -1021,30 +1020,30 @@ content:
       - name: titulo
         label: 'Título (ES)'
         type: string
-      - name: titulo_ca
-        label: 'Título (CA)'
-        type: string
-      - name: titulo_eu
-        label: 'Título (EU)'
-        type: string
-      - name: titulo_gl
-        label: 'Título (GL)'
-        type: string
-      - name: titulo_va
-        label: 'Título (VA)'
-        type: string
       - name: texto
         label: 'Contenido (ES)'
         type: rich-text
+      - name: titulo_ca
+        label: 'Título (CA)'
+        type: string
       - name: texto_ca
         label: 'Contenido (CA)'
         type: rich-text
+      - name: titulo_eu
+        label: 'Título (EU)'
+        type: string
       - name: texto_eu
         label: 'Contenido (EU)'
         type: rich-text
+      - name: titulo_gl
+        label: 'Título (GL)'
+        type: string
       - name: texto_gl
         label: 'Contenido (GL)'
         type: rich-text
+      - name: titulo_va
+        label: 'Título (VA)'
+        type: string
       - name: texto_va
         label: 'Contenido (VA)'
         type: rich-text
@@ -1061,30 +1060,30 @@ content:
       - name: titulo
         label: 'Título (ES)'
         type: string
-      - name: titulo_ca
-        label: 'Título (CA)'
-        type: string
-      - name: titulo_eu
-        label: 'Título (EU)'
-        type: string
-      - name: titulo_gl
-        label: 'Título (GL)'
-        type: string
-      - name: titulo_va
-        label: 'Título (VA)'
-        type: string
       - name: texto
         label: 'Contenido (ES)'
         type: rich-text
+      - name: titulo_ca
+        label: 'Título (CA)'
+        type: string
       - name: texto_ca
         label: 'Contenido (CA)'
         type: rich-text
+      - name: titulo_eu
+        label: 'Título (EU)'
+        type: string
       - name: texto_eu
         label: 'Contenido (EU)'
         type: rich-text
+      - name: titulo_gl
+        label: 'Título (GL)'
+        type: string
       - name: texto_gl
         label: 'Contenido (GL)'
         type: rich-text
+      - name: titulo_va
+        label: 'Título (VA)'
+        type: string
       - name: texto_va
         label: 'Contenido (VA)'
         type: rich-text
@@ -1101,30 +1100,30 @@ content:
       - name: titulo
         label: 'Título (ES)'
         type: string
-      - name: titulo_ca
-        label: 'Título (CA)'
-        type: string
-      - name: titulo_eu
-        label: 'Título (EU)'
-        type: string
-      - name: titulo_gl
-        label: 'Título (GL)'
-        type: string
-      - name: titulo_va
-        label: 'Título (VA)'
-        type: string
       - name: texto
         label: 'Contenido (ES)'
         type: rich-text
+      - name: titulo_ca
+        label: 'Título (CA)'
+        type: string
       - name: texto_ca
         label: 'Contenido (CA)'
         type: rich-text
+      - name: titulo_eu
+        label: 'Título (EU)'
+        type: string
       - name: texto_eu
         label: 'Contenido (EU)'
         type: rich-text
+      - name: titulo_gl
+        label: 'Título (GL)'
+        type: string
       - name: texto_gl
         label: 'Contenido (GL)'
         type: rich-text
+      - name: titulo_va
+        label: 'Título (VA)'
+        type: string
       - name: texto_va
         label: 'Contenido (VA)'
         type: rich-text
@@ -1141,30 +1140,30 @@ content:
       - name: titulo
         label: 'Título (ES)'
         type: string
-      - name: titulo_ca
-        label: 'Título (CA)'
-        type: string
-      - name: titulo_eu
-        label: 'Título (EU)'
-        type: string
-      - name: titulo_gl
-        label: 'Título (GL)'
-        type: string
-      - name: titulo_va
-        label: 'Título (VA)'
-        type: string
       - name: texto
         label: 'Contenido (ES)'
         type: rich-text
+      - name: titulo_ca
+        label: 'Título (CA)'
+        type: string
       - name: texto_ca
         label: 'Contenido (CA)'
         type: rich-text
+      - name: titulo_eu
+        label: 'Título (EU)'
+        type: string
       - name: texto_eu
         label: 'Contenido (EU)'
         type: rich-text
+      - name: titulo_gl
+        label: 'Título (GL)'
+        type: string
       - name: texto_gl
         label: 'Contenido (GL)'
         type: rich-text
+      - name: titulo_va
+        label: 'Título (VA)'
+        type: string
       - name: texto_va
         label: 'Contenido (VA)'
         type: rich-text
@@ -1181,30 +1180,30 @@ content:
       - name: titulo
         label: 'Título (ES)'
         type: string
-      - name: titulo_ca
-        label: 'Título (CA)'
-        type: string
-      - name: titulo_eu
-        label: 'Título (EU)'
-        type: string
-      - name: titulo_gl
-        label: 'Título (GL)'
-        type: string
-      - name: titulo_va
-        label: 'Título (VA)'
-        type: string
       - name: texto
         label: 'Contenido (ES)'
         type: rich-text
+      - name: titulo_ca
+        label: 'Título (CA)'
+        type: string
       - name: texto_ca
         label: 'Contenido (CA)'
         type: rich-text
+      - name: titulo_eu
+        label: 'Título (EU)'
+        type: string
       - name: texto_eu
         label: 'Contenido (EU)'
         type: rich-text
+      - name: titulo_gl
+        label: 'Título (GL)'
+        type: string
       - name: texto_gl
         label: 'Contenido (GL)'
         type: rich-text
+      - name: titulo_va
+        label: 'Título (VA)'
+        type: string
       - name: texto_va
         label: 'Contenido (VA)'
         type: rich-text
@@ -1221,30 +1220,30 @@ content:
       - name: titulo
         label: 'Título (ES)'
         type: string
-      - name: titulo_ca
-        label: 'Título (CA)'
-        type: string
-      - name: titulo_eu
-        label: 'Título (EU)'
-        type: string
-      - name: titulo_gl
-        label: 'Título (GL)'
-        type: string
-      - name: titulo_va
-        label: 'Título (VA)'
-        type: string
       - name: texto
         label: 'Contenido (ES)'
         type: rich-text
+      - name: titulo_ca
+        label: 'Título (CA)'
+        type: string
       - name: texto_ca
         label: 'Contenido (CA)'
         type: rich-text
+      - name: titulo_eu
+        label: 'Título (EU)'
+        type: string
       - name: texto_eu
         label: 'Contenido (EU)'
         type: rich-text
+      - name: titulo_gl
+        label: 'Título (GL)'
+        type: string
       - name: texto_gl
         label: 'Contenido (GL)'
         type: rich-text
+      - name: titulo_va
+        label: 'Título (VA)'
+        type: string
       - name: texto_va
         label: 'Contenido (VA)'
         type: rich-text
@@ -1261,30 +1260,30 @@ content:
       - name: titulo
         label: 'Título (ES)'
         type: string
-      - name: titulo_ca
-        label: 'Título (CA)'
-        type: string
-      - name: titulo_eu
-        label: 'Título (EU)'
-        type: string
-      - name: titulo_gl
-        label: 'Título (GL)'
-        type: string
-      - name: titulo_va
-        label: 'Título (VA)'
-        type: string
       - name: texto
         label: 'Contenido (ES)'
         type: rich-text
+      - name: titulo_ca
+        label: 'Título (CA)'
+        type: string
       - name: texto_ca
         label: 'Contenido (CA)'
         type: rich-text
+      - name: titulo_eu
+        label: 'Título (EU)'
+        type: string
       - name: texto_eu
         label: 'Contenido (EU)'
         type: rich-text
+      - name: titulo_gl
+        label: 'Título (GL)'
+        type: string
       - name: texto_gl
         label: 'Contenido (GL)'
         type: rich-text
+      - name: titulo_va
+        label: 'Título (VA)'
+        type: string
       - name: texto_va
         label: 'Contenido (VA)'
         type: rich-text
@@ -1301,30 +1300,30 @@ content:
       - name: titulo
         label: 'Título (ES)'
         type: string
-      - name: titulo_ca
-        label: 'Título (CA)'
-        type: string
-      - name: titulo_eu
-        label: 'Título (EU)'
-        type: string
-      - name: titulo_gl
-        label: 'Título (GL)'
-        type: string
-      - name: titulo_va
-        label: 'Título (VA)'
-        type: string
       - name: texto
         label: 'Contenido (ES)'
         type: rich-text
+      - name: titulo_ca
+        label: 'Título (CA)'
+        type: string
       - name: texto_ca
         label: 'Contenido (CA)'
         type: rich-text
+      - name: titulo_eu
+        label: 'Título (EU)'
+        type: string
       - name: texto_eu
         label: 'Contenido (EU)'
         type: rich-text
+      - name: titulo_gl
+        label: 'Título (GL)'
+        type: string
       - name: texto_gl
         label: 'Contenido (GL)'
         type: rich-text
+      - name: titulo_va
+        label: 'Título (VA)'
+        type: string
       - name: texto_va
         label: 'Contenido (VA)'
         type: rich-text
@@ -1341,30 +1340,30 @@ content:
       - name: titulo
         label: 'Título (ES)'
         type: string
-      - name: titulo_ca
-        label: 'Título (CA)'
-        type: string
-      - name: titulo_eu
-        label: 'Título (EU)'
-        type: string
-      - name: titulo_gl
-        label: 'Título (GL)'
-        type: string
-      - name: titulo_va
-        label: 'Título (VA)'
-        type: string
       - name: texto
         label: 'Contenido (ES)'
         type: rich-text
+      - name: titulo_ca
+        label: 'Título (CA)'
+        type: string
       - name: texto_ca
         label: 'Contenido (CA)'
         type: rich-text
+      - name: titulo_eu
+        label: 'Título (EU)'
+        type: string
       - name: texto_eu
         label: 'Contenido (EU)'
         type: rich-text
+      - name: titulo_gl
+        label: 'Título (GL)'
+        type: string
       - name: texto_gl
         label: 'Contenido (GL)'
         type: rich-text
+      - name: titulo_va
+        label: 'Título (VA)'
+        type: string
       - name: texto_va
         label: 'Contenido (VA)'
         type: rich-text
