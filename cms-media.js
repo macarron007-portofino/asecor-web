@@ -33,8 +33,8 @@
     });
   }
   // Versionar los enlaces evita reutilizar HTML antiguo al navegar tras un despliegue.
-  const versionedHref=href=>I.href(href.includes('?')?href:href+'?nav=20261205-11');
-  const originalDestinations=new Set(['index.html','asociacion.html','historia.html','resultados.html','documentacion.html','agentes-de-salud.html','educacion-sanitaria.html','apoyo-psicologico.html','voluntariado.html','actualidad.html','contacto.html']);
+  const versionedHref=href=>I.href(href.includes('?')?href:href+'?nav=20261210-1');
+  const originalDestinations=new Set(["index.html","asociacion.html","acto-inaugural.html","agentes-de-salud.html","fines.html","medios-personales.html","quienes-somos.html","resultados.html","educacion-sanitaria.html","educacion-actual.html","educacion-anteriores.html","presentaciones.html","control-estres.html","actividad-laboral.html","tratamiento-psicologico.html","justificacion.html","tratamiento.html","tecnicas.html","cifras-sede-central.html","cifras-sede-aranjuez.html","voluntariado.html","voluntariado-perfil.html","voluntariado-objetivos.html","voluntariado-fundamentacion.html","voluntariado-incorporacion.html","voluntariado-cifras.html","contacto.html"]);
   function menuTree(config, items) {
     if(!Array.isArray(config))throw Error('Configuración de menú inválida');
     const byId=new Map(), assigned=new Set();
