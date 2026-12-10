@@ -1,5 +1,13 @@
 {
   "titulo": "Actual",
   "texto": "-Vacío-",
-  "imagen": ""
+  "imagen": "",
+  "titulo_ca": "Actual",
+  "texto_ca": "-Buit-",
+  "titulo_eu": "Egungoa",
+  "texto_eu": "-Hutsik-",
+  "titulo_gl": "Actual",
+  "texto_gl": "-Baleiro-",
+  "titulo_va": "Actual",
+  "texto_va": "-Buit-"
 }

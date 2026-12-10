@@ -1,5 +1,13 @@
 {
   "titulo": "Perfil",
   "texto": "Este programa está abierto a todas aquellas personas sensibles y solidarias con los objetivos planteados por la Asociación. Siendo fundamental que los interesados tengan capacidad de trabajo en equipo, ya que las actividades a desarrollar forman parte de un proyecto común.",
-  "imagen": ""
+  "imagen": "",
+  "titulo_ca": "Perfil",
+  "texto_ca": "Aquest programa està obert a totes les persones sensibles i solidàries amb els objectius plantejats per l’Associació. És fonamental que les persones interessades tinguin capacitat de treball en equip, ja que les activitats que cal desenvolupar formen part d’un projecte comú.",
+  "titulo_eu": "Profila",
+  "texto_eu": "Programa hau Elkartearen helburuekiko sentiberak eta solidarioak diren pertsona guztiei irekita dago. Funtsezkoa da interesdunek taldean lan egiteko gaitasuna izatea, egin beharreko jarduerak proiektu komun baten parte baitira.",
+  "titulo_gl": "Perfil",
+  "texto_gl": "Este programa está aberto a todas as persoas sensibles e solidarias cos obxectivos formulados pola Asociación. É fundamental que as persoas interesadas teñan capacidade de traballo en equipo, xa que as actividades que se van desenvolver forman parte dun proxecto común.",
+  "titulo_va": "Perfil",
+  "texto_va": "Este programa està obert a totes les persones sensibles i solidàries amb els objectius plantejats per l’Associació. És fonamental que les persones interessades tinguen capacitat de treball en equip, ja que les activitats que cal desenvolupar formen part d’un projecte comú."
 }

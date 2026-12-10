@@ -5,7 +5,11 @@
     "destino": "index.html",
     "padre": "",
     "orden": 10,
-    "visible": true
+    "visible": true,
+    "titulo_ca": "Inici",
+    "titulo_eu": "Hasiera",
+    "titulo_gl": "Inicio",
+    "titulo_va": "Inici"
   },
   {
     "id": "asociacion",
@@ -13,7 +17,11 @@
     "destino": "asociacion.html",
     "padre": "",
     "orden": 20,
-    "visible": true
+    "visible": true,
+    "titulo_ca": "L’associació",
+    "titulo_eu": "Elkartea",
+    "titulo_gl": "A asociación",
+    "titulo_va": "L’associació"
   },
   {
     "id": "acto-inaugural",
@@ -21,7 +29,11 @@
     "destino": "acto-inaugural.html",
     "padre": "asociacion",
     "orden": 30,
-    "visible": true
+    "visible": true,
+    "titulo_ca": "Acte inaugural",
+    "titulo_eu": "Inaugurazio-ekitaldia",
+    "titulo_gl": "Acto inaugural",
+    "titulo_va": "Acte inaugural"
   },
   {
     "id": "agentes-de-salud",
@@ -29,7 +41,11 @@
     "destino": "agentes-de-salud.html",
     "padre": "asociacion",
     "orden": 40,
-    "visible": true
+    "visible": true,
+    "titulo_ca": "Agents de salut",
+    "titulo_eu": "Osasun-eragileak",
+    "titulo_gl": "Axentes de saúde",
+    "titulo_va": "Agents de salut"
   },
   {
     "id": "fines",
@@ -37,7 +53,11 @@
     "destino": "fines.html",
     "padre": "asociacion",
     "orden": 50,
-    "visible": true
+    "visible": true,
+    "titulo_ca": "Fins",
+    "titulo_eu": "Helburuak",
+    "titulo_gl": "Fins",
+    "titulo_va": "Fins"
   },
   {
     "id": "medios-personales",
@@ -45,7 +65,11 @@
     "destino": "medios-personales.html",
     "padre": "asociacion",
     "orden": 60,
-    "visible": true
+    "visible": true,
+    "titulo_ca": "Mitjans personals",
+    "titulo_eu": "Giza baliabideak",
+    "titulo_gl": "Medios persoais",
+    "titulo_va": "Mitjans personals"
   },
   {
     "id": "quienes-somos",
@@ -53,7 +77,11 @@
     "destino": "quienes-somos.html",
     "padre": "asociacion",
     "orden": 70,
-    "visible": true
+    "visible": true,
+    "titulo_ca": "Qui som?",
+    "titulo_eu": "Nor gara?",
+    "titulo_gl": "Quen somos?",
+    "titulo_va": "Qui som?"
   },
   {
     "id": "resultados",
@@ -61,7 +89,11 @@
     "destino": "resultados.html",
     "padre": "asociacion",
     "orden": 80,
-    "visible": true
+    "visible": true,
+    "titulo_ca": "Resultats",
+    "titulo_eu": "Emaitzak",
+    "titulo_gl": "Resultados",
+    "titulo_va": "Resultats"
   },
   {
     "id": "educacion-sanitaria",
@@ -69,7 +101,11 @@
     "destino": "educacion-sanitaria.html",
     "padre": "",
     "orden": 90,
-    "visible": true
+    "visible": true,
+    "titulo_ca": "Educació sanitària",
+    "titulo_eu": "Osasun-hezkuntza",
+    "titulo_gl": "Educación sanitaria",
+    "titulo_va": "Educació sanitària"
   },
   {
     "id": "educacion-actual",
@@ -77,7 +113,11 @@
     "destino": "educacion-actual.html",
     "padre": "educacion-sanitaria",
     "orden": 100,
-    "visible": true
+    "visible": true,
+    "titulo_ca": "Actual",
+    "titulo_eu": "Egungoa",
+    "titulo_gl": "Actual",
+    "titulo_va": "Actual"
   },
   {
     "id": "educacion-anteriores",
@@ -85,7 +125,11 @@
     "destino": "educacion-anteriores.html",
     "padre": "educacion-sanitaria",
     "orden": 110,
-    "visible": true
+    "visible": true,
+    "titulo_ca": "Anteriors",
+    "titulo_eu": "Aurrekoak",
+    "titulo_gl": "Anteriores",
+    "titulo_va": "Anteriors"
   },
   {
     "id": "presentaciones",
@@ -93,7 +137,11 @@
     "destino": "presentaciones.html",
     "padre": "educacion-sanitaria",
     "orden": 120,
-    "visible": true
+    "visible": true,
+    "titulo_ca": "Presentacions",
+    "titulo_eu": "Aurkezpenak",
+    "titulo_gl": "Presentacións",
+    "titulo_va": "Presentacions"
   },
   {
     "id": "control-estres",
@@ -101,7 +149,11 @@
     "destino": "control-estres.html",
     "padre": "presentaciones",
     "orden": 130,
-    "visible": true
+    "visible": true,
+    "titulo_ca": "Control de l’estrès en el pacient cardiòpata",
+    "titulo_eu": "Estresaren kontrola bihotzeko gaixoarengan",
+    "titulo_gl": "Control do estrés no paciente cardiópata",
+    "titulo_va": "Control de l’estrés en el pacient cardiòpata"
   },
   {
     "id": "actividad-laboral",
@@ -109,7 +161,11 @@
     "destino": "actividad-laboral.html",
     "padre": "presentaciones",
     "orden": 140,
-    "visible": true
+    "visible": true,
+    "titulo_ca": "L’activitat laboral com a factor de risc cardiovascular",
+    "titulo_eu": "Lan-jarduera arrisku kardiobaskularreko faktore gisa",
+    "titulo_gl": "A actividade laboral como factor de risco cardiovascular",
+    "titulo_va": "L’activitat laboral com a factor de risc cardiovascular"
   },
   {
     "id": "tratamiento-psicologico",
@@ -117,7 +173,11 @@
     "destino": "tratamiento-psicologico.html",
     "padre": "",
     "orden": 150,
-    "visible": true
+    "visible": true,
+    "titulo_ca": "Tractament psicològic",
+    "titulo_eu": "Tratamendu psikologikoa",
+    "titulo_gl": "Tratamento psicolóxico",
+    "titulo_va": "Tractament psicològic"
   },
   {
     "id": "justificacion",
@@ -125,7 +185,11 @@
     "destino": "justificacion.html",
     "padre": "tratamiento-psicologico",
     "orden": 160,
-    "visible": true
+    "visible": true,
+    "titulo_ca": "Justificació",
+    "titulo_eu": "Justifikazioa",
+    "titulo_gl": "Xustificación",
+    "titulo_va": "Justificació"
   },
   {
     "id": "tratamiento",
@@ -133,7 +197,11 @@
     "destino": "tratamiento.html",
     "padre": "tratamiento-psicologico",
     "orden": 170,
-    "visible": true
+    "visible": true,
+    "titulo_ca": "Tractament",
+    "titulo_eu": "Tratamendua",
+    "titulo_gl": "Tratamento",
+    "titulo_va": "Tractament"
   },
   {
     "id": "tecnicas",
@@ -141,7 +209,11 @@
     "destino": "tecnicas.html",
     "padre": "tratamiento-psicologico",
     "orden": 180,
-    "visible": true
+    "visible": true,
+    "titulo_ca": "Tècniques",
+    "titulo_eu": "Teknikak",
+    "titulo_gl": "Técnicas",
+    "titulo_va": "Tècniques"
   },
   {
     "id": "cifras-sede-central",
@@ -149,7 +221,11 @@
     "destino": "cifras-sede-central.html",
     "padre": "tratamiento-psicologico",
     "orden": 190,
-    "visible": true
+    "visible": true,
+    "titulo_ca": "Xifres de la seu central",
+    "titulo_eu": "Egoitza nagusiko datuak",
+    "titulo_gl": "Cifras da sede central",
+    "titulo_va": "Xifres de la seu central"
   },
   {
     "id": "cifras-sede-aranjuez",
@@ -157,7 +233,11 @@
     "destino": "cifras-sede-aranjuez.html",
     "padre": "tratamiento-psicologico",
     "orden": 200,
-    "visible": true
+    "visible": true,
+    "titulo_ca": "Xifres de la seu d’Aranjuez",
+    "titulo_eu": "Aranjuezko egoitzako datuak",
+    "titulo_gl": "Cifras da sede de Aranjuez",
+    "titulo_va": "Xifres de la seu d’Aranjuez"
   },
   {
     "id": "voluntariado",
@@ -165,7 +245,11 @@
     "destino": "voluntariado.html",
     "padre": "",
     "orden": 210,
-    "visible": true
+    "visible": true,
+    "titulo_ca": "Voluntariat",
+    "titulo_eu": "Boluntariotza",
+    "titulo_gl": "Voluntariado",
+    "titulo_va": "Voluntariat"
   },
   {
     "id": "voluntariado-perfil",
@@ -173,7 +257,11 @@
     "destino": "voluntariado-perfil.html",
     "padre": "voluntariado",
     "orden": 220,
-    "visible": true
+    "visible": true,
+    "titulo_ca": "Perfil",
+    "titulo_eu": "Profila",
+    "titulo_gl": "Perfil",
+    "titulo_va": "Perfil"
   },
   {
     "id": "voluntariado-objetivos",
@@ -181,7 +269,11 @@
     "destino": "voluntariado-objetivos.html",
     "padre": "voluntariado",
     "orden": 230,
-    "visible": true
+    "visible": true,
+    "titulo_ca": "Objectius",
+    "titulo_eu": "Helburuak",
+    "titulo_gl": "Obxectivos",
+    "titulo_va": "Objectius"
   },
   {
     "id": "voluntariado-fundamentacion",
@@ -189,7 +281,11 @@
     "destino": "voluntariado-fundamentacion.html",
     "padre": "voluntariado",
     "orden": 240,
-    "visible": true
+    "visible": true,
+    "titulo_ca": "Fonamentació",
+    "titulo_eu": "Oinarriak",
+    "titulo_gl": "Fundamentación",
+    "titulo_va": "Fonamentació"
   },
   {
     "id": "voluntariado-incorporacion",
@@ -197,7 +293,11 @@
     "destino": "voluntariado-incorporacion.html",
     "padre": "voluntariado",
     "orden": 250,
-    "visible": true
+    "visible": true,
+    "titulo_ca": "Incorporació i seguiment",
+    "titulo_eu": "Inkorporazioa eta jarraipena",
+    "titulo_gl": "Incorporación e seguimento",
+    "titulo_va": "Incorporació i seguiment"
   },
   {
     "id": "voluntariado-cifras",
@@ -205,6 +305,10 @@
     "destino": "voluntariado-cifras.html",
     "padre": "voluntariado",
     "orden": 260,
-    "visible": true
+    "visible": true,
+    "titulo_ca": "Xifres",
+    "titulo_eu": "Datuak",
+    "titulo_gl": "Cifras",
+    "titulo_va": "Xifres"
   }
 ]
