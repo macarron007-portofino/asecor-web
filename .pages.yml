@@ -61,6 +61,15 @@ content:
       - name: texto
         label: 'Texto principal (ES)'
         type: rich-text
+      - name: titulo_en
+        label: 'Título (EN)'
+        type: string
+      - name: resumen_en
+        label: 'Resumen (EN)'
+        type: text
+      - name: texto_en
+        label: 'Texto principal (EN)'
+        type: rich-text
       - name: titulo_ca
         label: 'Título (CA)'
         type: string
@@ -133,6 +142,12 @@ content:
       - name: texto
         label: 'Contenido (ES)'
         type: rich-text
+      - name: titulo_en
+        label: 'Título (EN)'
+        type: string
+      - name: texto_en
+        label: 'Contenido (EN)'
+        type: rich-text
       - name: titulo_ca
         label: 'Título (CA)'
         type: string
@@ -182,6 +197,9 @@ content:
         label: 'Título (ES)'
         type: string
         required: true
+      - name: titulo_en
+        label: 'Título (EN)'
+        type: string
       - name: titulo_ca
         label: 'Título (CA)'
         type: string
@@ -214,6 +232,13 @@ content:
       - name: descripcion
         label: 'Nombre completo (ES)'
         type: string
+      - name: descripcion_en
+        label: 'Nombre completo (EN)'
+        type: string
+      - name: idioma_en
+        label: 'Mostrar idioma Inglés (EN)'
+        type: boolean
+        description: 'Al desactivar, se oculta en la web y se conservan todos los campos de traducción.'
       - name: descripcion_ca
         label: 'Nombre completo (CA)'
         type: string
@@ -262,6 +287,9 @@ content:
         label: 'Texto del menú (ES)'
         type: string
         required: true
+      - name: titulo_en
+        label: 'Texto del menú (EN)'
+        type: string
       - name: titulo_ca
         label: 'Texto del menú (CA)'
         type: string
@@ -303,6 +331,12 @@ content:
       - name: texto
         label: 'Contenido (ES)'
         type: rich-text
+      - name: titulo_en
+        label: 'Título (EN)'
+        type: string
+      - name: texto_en
+        label: 'Contenido (EN)'
+        type: rich-text
       - name: titulo_ca
         label: 'Título (CA)'
         type: string
@@ -342,6 +376,12 @@ content:
         type: string
       - name: texto
         label: 'Contenido (ES)'
+        type: rich-text
+      - name: titulo_en
+        label: 'Título (EN)'
+        type: string
+      - name: texto_en
+        label: 'Contenido (EN)'
         type: rich-text
       - name: titulo_ca
         label: 'Título (CA)'
@@ -383,6 +423,12 @@ content:
       - name: texto
         label: 'Contenido (ES)'
         type: rich-text
+      - name: titulo_en
+        label: 'Título (EN)'
+        type: string
+      - name: texto_en
+        label: 'Contenido (EN)'
+        type: rich-text
       - name: titulo_ca
         label: 'Título (CA)'
         type: string
@@ -422,6 +468,12 @@ content:
         type: string
       - name: texto
         label: 'Contenido (ES)'
+        type: rich-text
+      - name: titulo_en
+        label: 'Título (EN)'
+        type: string
+      - name: texto_en
+        label: 'Contenido (EN)'
         type: rich-text
       - name: titulo_ca
         label: 'Título (CA)'
@@ -463,6 +515,12 @@ content:
       - name: texto
         label: 'Contenido (ES)'
         type: rich-text
+      - name: titulo_en
+        label: 'Título (EN)'
+        type: string
+      - name: texto_en
+        label: 'Contenido (EN)'
+        type: rich-text
       - name: titulo_ca
         label: 'Título (CA)'
         type: string
@@ -502,6 +560,12 @@ content:
         type: string
       - name: texto
         label: 'Contenido (ES)'
+        type: rich-text
+      - name: titulo_en
+        label: 'Título (EN)'
+        type: string
+      - name: texto_en
+        label: 'Contenido (EN)'
         type: rich-text
       - name: titulo_ca
         label: 'Título (CA)'
@@ -543,6 +607,12 @@ content:
       - name: texto
         label: 'Contenido (ES)'
         type: rich-text
+      - name: titulo_en
+        label: 'Título (EN)'
+        type: string
+      - name: texto_en
+        label: 'Contenido (EN)'
+        type: rich-text
       - name: titulo_ca
         label: 'Título (CA)'
         type: string
@@ -582,6 +652,12 @@ content:
         type: string
       - name: texto
         label: 'Contenido (ES)'
+        type: rich-text
+      - name: titulo_en
+        label: 'Título (EN)'
+        type: string
+      - name: texto_en
+        label: 'Contenido (EN)'
         type: rich-text
       - name: titulo_ca
         label: 'Título (CA)'
@@ -623,6 +699,12 @@ content:
       - name: texto
         label: 'Contenido (ES)'
         type: rich-text
+      - name: titulo_en
+        label: 'Título (EN)'
+        type: string
+      - name: texto_en
+        label: 'Contenido (EN)'
+        type: rich-text
       - name: titulo_ca
         label: 'Título (CA)'
         type: string
@@ -662,6 +744,12 @@ content:
         type: string
       - name: texto
         label: 'Contenido (ES)'
+        type: rich-text
+      - name: titulo_en
+        label: 'Título (EN)'
+        type: string
+      - name: texto_en
+        label: 'Contenido (EN)'
         type: rich-text
       - name: titulo_ca
         label: 'Título (CA)'
@@ -703,6 +791,12 @@ content:
       - name: texto
         label: 'Contenido (ES)'
         type: rich-text
+      - name: titulo_en
+        label: 'Título (EN)'
+        type: string
+      - name: texto_en
+        label: 'Contenido (EN)'
+        type: rich-text
       - name: titulo_ca
         label: 'Título (CA)'
         type: string
@@ -742,6 +836,12 @@ content:
         type: string
       - name: texto
         label: 'Contenido (ES)'
+        type: rich-text
+      - name: titulo_en
+        label: 'Título (EN)'
+        type: string
+      - name: texto_en
+        label: 'Contenido (EN)'
         type: rich-text
       - name: titulo_ca
         label: 'Título (CA)'
@@ -783,6 +883,12 @@ content:
       - name: texto
         label: 'Contenido (ES)'
         type: rich-text
+      - name: titulo_en
+        label: 'Título (EN)'
+        type: string
+      - name: texto_en
+        label: 'Contenido (EN)'
+        type: rich-text
       - name: titulo_ca
         label: 'Título (CA)'
         type: string
@@ -822,6 +928,12 @@ content:
         type: string
       - name: texto
         label: 'Contenido (ES)'
+        type: rich-text
+      - name: titulo_en
+        label: 'Título (EN)'
+        type: string
+      - name: texto_en
+        label: 'Contenido (EN)'
         type: rich-text
       - name: titulo_ca
         label: 'Título (CA)'
@@ -863,6 +975,12 @@ content:
       - name: texto
         label: 'Contenido (ES)'
         type: rich-text
+      - name: titulo_en
+        label: 'Título (EN)'
+        type: string
+      - name: texto_en
+        label: 'Contenido (EN)'
+        type: rich-text
       - name: titulo_ca
         label: 'Título (CA)'
         type: string
@@ -902,6 +1020,12 @@ content:
         type: string
       - name: texto
         label: 'Contenido (ES)'
+        type: rich-text
+      - name: titulo_en
+        label: 'Título (EN)'
+        type: string
+      - name: texto_en
+        label: 'Contenido (EN)'
         type: rich-text
       - name: titulo_ca
         label: 'Título (CA)'
@@ -943,6 +1067,12 @@ content:
       - name: texto
         label: 'Contenido (ES)'
         type: rich-text
+      - name: titulo_en
+        label: 'Título (EN)'
+        type: string
+      - name: texto_en
+        label: 'Contenido (EN)'
+        type: rich-text
       - name: titulo_ca
         label: 'Título (CA)'
         type: string
@@ -982,6 +1112,12 @@ content:
         type: string
       - name: texto
         label: 'Contenido (ES)'
+        type: rich-text
+      - name: titulo_en
+        label: 'Título (EN)'
+        type: string
+      - name: texto_en
+        label: 'Contenido (EN)'
         type: rich-text
       - name: titulo_ca
         label: 'Título (CA)'
@@ -1023,6 +1159,12 @@ content:
       - name: texto
         label: 'Contenido (ES)'
         type: rich-text
+      - name: titulo_en
+        label: 'Título (EN)'
+        type: string
+      - name: texto_en
+        label: 'Contenido (EN)'
+        type: rich-text
       - name: titulo_ca
         label: 'Título (CA)'
         type: string
@@ -1062,6 +1204,12 @@ content:
         type: string
       - name: texto
         label: 'Contenido (ES)'
+        type: rich-text
+      - name: titulo_en
+        label: 'Título (EN)'
+        type: string
+      - name: texto_en
+        label: 'Contenido (EN)'
         type: rich-text
       - name: titulo_ca
         label: 'Título (CA)'
@@ -1103,6 +1251,12 @@ content:
       - name: texto
         label: 'Contenido (ES)'
         type: rich-text
+      - name: titulo_en
+        label: 'Título (EN)'
+        type: string
+      - name: texto_en
+        label: 'Contenido (EN)'
+        type: rich-text
       - name: titulo_ca
         label: 'Título (CA)'
         type: string
@@ -1142,6 +1296,12 @@ content:
         type: string
       - name: texto
         label: 'Contenido (ES)'
+        type: rich-text
+      - name: titulo_en
+        label: 'Título (EN)'
+        type: string
+      - name: texto_en
+        label: 'Contenido (EN)'
         type: rich-text
       - name: titulo_ca
         label: 'Título (CA)'
@@ -1183,6 +1343,12 @@ content:
       - name: texto
         label: 'Contenido (ES)'
         type: rich-text
+      - name: titulo_en
+        label: 'Título (EN)'
+        type: string
+      - name: texto_en
+        label: 'Contenido (EN)'
+        type: rich-text
       - name: titulo_ca
         label: 'Título (CA)'
         type: string
@@ -1222,6 +1388,12 @@ content:
         type: string
       - name: texto
         label: 'Contenido (ES)'
+        type: rich-text
+      - name: titulo_en
+        label: 'Título (EN)'
+        type: string
+      - name: texto_en
+        label: 'Contenido (EN)'
         type: rich-text
       - name: titulo_ca
         label: 'Título (CA)'
@@ -1263,6 +1435,12 @@ content:
       - name: texto
         label: 'Contenido (ES)'
         type: rich-text
+      - name: titulo_en
+        label: 'Título (EN)'
+        type: string
+      - name: texto_en
+        label: 'Contenido (EN)'
+        type: rich-text
       - name: titulo_ca
         label: 'Título (CA)'
         type: string
@@ -1303,6 +1481,12 @@ content:
       - name: texto
         label: 'Contenido (ES)'
         type: rich-text
+      - name: titulo_en
+        label: 'Título (EN)'
+        type: string
+      - name: texto_en
+        label: 'Contenido (EN)'
+        type: rich-text
       - name: titulo_ca
         label: 'Título (CA)'
         type: string
@@ -1342,6 +1526,12 @@ content:
         type: string
       - name: texto
         label: 'Contenido (ES)'
+        type: rich-text
+      - name: titulo_en
+        label: 'Título (EN)'
+        type: string
+      - name: texto_en
+        label: 'Contenido (EN)'
         type: rich-text
       - name: titulo_ca
         label: 'Título (CA)'

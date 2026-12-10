@@ -9,7 +9,8 @@
     "titulo_ca": "Inici",
     "titulo_eu": "Hasiera",
     "titulo_gl": "Inicio",
-    "titulo_va": "Inici"
+    "titulo_va": "Inici",
+    "titulo_en": "Home"
   },
   {
     "id": "asociacion",
@@ -21,7 +22,8 @@
     "titulo_ca": "L’associació",
     "titulo_eu": "Elkartea",
     "titulo_gl": "A asociación",
-    "titulo_va": "L’associació"
+    "titulo_va": "L’associació",
+    "titulo_en": "The Association"
   },
   {
     "id": "acto-inaugural",
@@ -33,7 +35,8 @@
     "titulo_ca": "Acte inaugural",
     "titulo_eu": "Inaugurazio-ekitaldia",
     "titulo_gl": "Acto inaugural",
-    "titulo_va": "Acte inaugural"
+    "titulo_va": "Acte inaugural",
+    "titulo_en": "Inaugural ceremony"
   },
   {
     "id": "agentes-de-salud",
@@ -45,7 +48,8 @@
     "titulo_ca": "Agents de salut",
     "titulo_eu": "Osasun-eragileak",
     "titulo_gl": "Axentes de saúde",
-    "titulo_va": "Agents de salut"
+    "titulo_va": "Agents de salut",
+    "titulo_en": "Health advocates"
   },
   {
     "id": "fines",
@@ -57,7 +61,8 @@
     "titulo_ca": "Fins",
     "titulo_eu": "Helburuak",
     "titulo_gl": "Fins",
-    "titulo_va": "Fins"
+    "titulo_va": "Fins",
+    "titulo_en": "Aims"
   },
   {
     "id": "medios-personales",
@@ -69,7 +74,8 @@
     "titulo_ca": "Mitjans personals",
     "titulo_eu": "Giza baliabideak",
     "titulo_gl": "Medios persoais",
-    "titulo_va": "Mitjans personals"
+    "titulo_va": "Mitjans personals",
+    "titulo_en": "Human resources"
   },
   {
     "id": "quienes-somos",
@@ -81,7 +87,8 @@
     "titulo_ca": "Qui som?",
     "titulo_eu": "Nor gara?",
     "titulo_gl": "Quen somos?",
-    "titulo_va": "Qui som?"
+    "titulo_va": "Qui som?",
+    "titulo_en": "Who are we?"
   },
   {
     "id": "resultados",
@@ -93,7 +100,8 @@
     "titulo_ca": "Resultats",
     "titulo_eu": "Emaitzak",
     "titulo_gl": "Resultados",
-    "titulo_va": "Resultats"
+    "titulo_va": "Resultats",
+    "titulo_en": "Results"
   },
   {
     "id": "educacion-sanitaria",
@@ -105,7 +113,8 @@
     "titulo_ca": "Educació sanitària",
     "titulo_eu": "Osasun-hezkuntza",
     "titulo_gl": "Educación sanitaria",
-    "titulo_va": "Educació sanitària"
+    "titulo_va": "Educació sanitària",
+    "titulo_en": "Health education"
   },
   {
     "id": "educacion-actual",
@@ -117,7 +126,8 @@
     "titulo_ca": "Actual",
     "titulo_eu": "Egungoa",
     "titulo_gl": "Actual",
-    "titulo_va": "Actual"
+    "titulo_va": "Actual",
+    "titulo_en": "Current"
   },
   {
     "id": "educacion-anteriores",
@@ -129,7 +139,8 @@
     "titulo_ca": "Anteriors",
     "titulo_eu": "Aurrekoak",
     "titulo_gl": "Anteriores",
-    "titulo_va": "Anteriors"
+    "titulo_va": "Anteriors",
+    "titulo_en": "Previous"
   },
   {
     "id": "presentaciones",
@@ -141,7 +152,8 @@
     "titulo_ca": "Presentacions",
     "titulo_eu": "Aurkezpenak",
     "titulo_gl": "Presentacións",
-    "titulo_va": "Presentacions"
+    "titulo_va": "Presentacions",
+    "titulo_en": "Presentations"
   },
   {
     "id": "control-estres",
@@ -153,7 +165,8 @@
     "titulo_ca": "Control de l’estrès en el pacient cardiòpata",
     "titulo_eu": "Estresaren kontrola bihotzeko gaixoarengan",
     "titulo_gl": "Control do estrés no paciente cardiópata",
-    "titulo_va": "Control de l’estrés en el pacient cardiòpata"
+    "titulo_va": "Control de l’estrés en el pacient cardiòpata",
+    "titulo_en": "Stress management in cardiac patients"
   },
   {
     "id": "actividad-laboral",
@@ -165,7 +178,8 @@
     "titulo_ca": "L’activitat laboral com a factor de risc cardiovascular",
     "titulo_eu": "Lan-jarduera arrisku kardiobaskularreko faktore gisa",
     "titulo_gl": "A actividade laboral como factor de risco cardiovascular",
-    "titulo_va": "L’activitat laboral com a factor de risc cardiovascular"
+    "titulo_va": "L’activitat laboral com a factor de risc cardiovascular",
+    "titulo_en": "Work activity as a cardiovascular risk factor"
   },
   {
     "id": "tratamiento-psicologico",
@@ -177,7 +191,8 @@
     "titulo_ca": "Tractament psicològic",
     "titulo_eu": "Tratamendu psikologikoa",
     "titulo_gl": "Tratamento psicolóxico",
-    "titulo_va": "Tractament psicològic"
+    "titulo_va": "Tractament psicològic",
+    "titulo_en": "Psychological treatment"
   },
   {
     "id": "justificacion",
@@ -189,7 +204,8 @@
     "titulo_ca": "Justificació",
     "titulo_eu": "Justifikazioa",
     "titulo_gl": "Xustificación",
-    "titulo_va": "Justificació"
+    "titulo_va": "Justificació",
+    "titulo_en": "Rationale"
   },
   {
     "id": "tratamiento",
@@ -201,7 +217,8 @@
     "titulo_ca": "Tractament",
     "titulo_eu": "Tratamendua",
     "titulo_gl": "Tratamento",
-    "titulo_va": "Tractament"
+    "titulo_va": "Tractament",
+    "titulo_en": "Treatment"
   },
   {
     "id": "tecnicas",
@@ -213,7 +230,8 @@
     "titulo_ca": "Tècniques",
     "titulo_eu": "Teknikak",
     "titulo_gl": "Técnicas",
-    "titulo_va": "Tècniques"
+    "titulo_va": "Tècniques",
+    "titulo_en": "Techniques"
   },
   {
     "id": "cifras-sede-central",
@@ -225,7 +243,8 @@
     "titulo_ca": "Xifres de la seu central",
     "titulo_eu": "Egoitza nagusiko datuak",
     "titulo_gl": "Cifras da sede central",
-    "titulo_va": "Xifres de la seu central"
+    "titulo_va": "Xifres de la seu central",
+    "titulo_en": "Head office statistics"
   },
   {
     "id": "cifras-sede-aranjuez",
@@ -237,7 +256,8 @@
     "titulo_ca": "Xifres de la seu d’Aranjuez",
     "titulo_eu": "Aranjuezko egoitzako datuak",
     "titulo_gl": "Cifras da sede de Aranjuez",
-    "titulo_va": "Xifres de la seu d’Aranjuez"
+    "titulo_va": "Xifres de la seu d’Aranjuez",
+    "titulo_en": "Aranjuez office statistics"
   },
   {
     "id": "voluntariado",
@@ -249,7 +269,8 @@
     "titulo_ca": "Voluntariat",
     "titulo_eu": "Boluntariotza",
     "titulo_gl": "Voluntariado",
-    "titulo_va": "Voluntariat"
+    "titulo_va": "Voluntariat",
+    "titulo_en": "Volunteering"
   },
   {
     "id": "voluntariado-perfil",
@@ -261,7 +282,8 @@
     "titulo_ca": "Perfil",
     "titulo_eu": "Profila",
     "titulo_gl": "Perfil",
-    "titulo_va": "Perfil"
+    "titulo_va": "Perfil",
+    "titulo_en": "Profile"
   },
   {
     "id": "voluntariado-objetivos",
@@ -273,7 +295,8 @@
     "titulo_ca": "Objectius",
     "titulo_eu": "Helburuak",
     "titulo_gl": "Obxectivos",
-    "titulo_va": "Objectius"
+    "titulo_va": "Objectius",
+    "titulo_en": "Objectives"
   },
   {
     "id": "voluntariado-fundamentacion",
@@ -285,7 +308,8 @@
     "titulo_ca": "Fonamentació",
     "titulo_eu": "Oinarriak",
     "titulo_gl": "Fundamentación",
-    "titulo_va": "Fonamentació"
+    "titulo_va": "Fonamentació",
+    "titulo_en": "Rationale"
   },
   {
     "id": "voluntariado-incorporacion",
@@ -297,7 +321,8 @@
     "titulo_ca": "Incorporació i seguiment",
     "titulo_eu": "Inkorporazioa eta jarraipena",
     "titulo_gl": "Incorporación e seguimento",
-    "titulo_va": "Incorporació i seguiment"
+    "titulo_va": "Incorporació i seguiment",
+    "titulo_en": "Joining and follow-up"
   },
   {
     "id": "voluntariado-cifras",
@@ -309,6 +334,7 @@
     "titulo_ca": "Xifres",
     "titulo_eu": "Datuak",
     "titulo_gl": "Cifras",
-    "titulo_va": "Xifres"
+    "titulo_va": "Xifres",
+    "titulo_en": "Statistics"
   }
 ]

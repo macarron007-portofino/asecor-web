@@ -9,5 +9,7 @@
   "titulo_gl": "Cifras da sede de Aranjuez",
   "texto_gl": "Delegación ASECOR Aranjuez\n\n| Ano | Tratamento individual | Tratamento de parella | Terapia de grupo | Total de pacientes tratados |\n| --- | --- | --- | --- | --- |\n| 2006 | 12 | 15 | 54 | 81 |\n| 2007 | 15 | 17 | 72 | 104 |\n| 2008 | 24 | 19 | 93 | 136 |\n| 2009 | 21 | 23 | 89 | 132 |\n\n20 días de consulta por ano.",
   "titulo_va": "Xifres de la seu d’Aranjuez",
-  "texto_va": "Delegació ASECOR Aranjuez\n\n| Any | Tractament individual | Tractament de parella | Teràpia de grup | Total de pacients tractats |\n| --- | --- | --- | --- | --- |\n| 2006 | 12 | 15 | 54 | 81 |\n| 2007 | 15 | 17 | 72 | 104 |\n| 2008 | 24 | 19 | 93 | 136 |\n| 2009 | 21 | 23 | 89 | 132 |\n\n20 dies de consulta per any."
+  "texto_va": "Delegació ASECOR Aranjuez\n\n| Any | Tractament individual | Tractament de parella | Teràpia de grup | Total de pacients tractats |\n| --- | --- | --- | --- | --- |\n| 2006 | 12 | 15 | 54 | 81 |\n| 2007 | 15 | 17 | 72 | 104 |\n| 2008 | 24 | 19 | 93 | 136 |\n| 2009 | 21 | 23 | 89 | 132 |\n\n20 dies de consulta per any.",
+  "titulo_en": "Aranjuez office statistics",
+  "texto_en": "ASECOR Aranjuez branch\n\n| Year | Individual treatment | Couples treatment | Group therapy | Total patients treated |\n| --- | --- | --- | --- | --- |\n| 2006 | 12 | 15 | 54 | 81 |\n| 2007 | 15 | 17 | 72 | 104 |\n| 2008 | 24 | 19 | 93 | 136 |\n| 2009 | 21 | 23 | 89 | 132 |\n\n20 consultation days per year."
 }
