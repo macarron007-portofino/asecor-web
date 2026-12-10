@@ -1,5 +1,13 @@
 {
   "titulo": "Agentes de salud",
   "texto": "Título otorgado por la Gerencia del Hospital Universitario “12 de Octubre” a la Asociación de Enfermos del Corazón Hospital “12 de Octubre”, declarándola AGENTES DE SALUD, en virtud del trabajo desarrollado en dicho Hospital.\n\n![Diploma de Agentes de Salud](/assets/uploads/diploma-agentes-de-salud.jpeg)",
-  "imagen": ""
+  "imagen": "",
+  "titulo_ca": "Agents de salut",
+  "texto_ca": "Títol atorgat per la Gerència de l’Hospital Universitari “12 de Octubre” a l’Associació de Malalts del Cor Hospital “12 de Octubre”, que la declara AGENTS DE SALUT en virtut de la tasca desenvolupada en aquest hospital.\n\n![Diploma d’Agents de Salut](/assets/uploads/diploma-agentes-de-salud.jpeg)",
+  "titulo_eu": "Osasun-eragileak",
+  "texto_eu": "12 de Octubre Unibertsitate Ospitaleko Gerentziak 12 de Octubre Ospitaleko Bihotzeko Gaixoen Elkarteari emandako titulua, ospitale horretan egindako lanagatik OSASUN-ERAGILE izendatzen duena.\n\n![Osasun-eragileen diploma](/assets/uploads/diploma-agentes-de-salud.jpeg)",
+  "titulo_gl": "Axentes de saúde",
+  "texto_gl": "Título outorgado pola Xerencia do Hospital Universitario “12 de Octubre” á Asociación de Enfermos do Corazón Hospital “12 de Octubre”, declarándoa AXENTES DE SAÚDE en virtude do traballo desenvolvido no devandito hospital.\n\n![Diploma de Axentes de Saúde](/assets/uploads/diploma-agentes-de-salud.jpeg)",
+  "titulo_va": "Agents de salut",
+  "texto_va": "Títol atorgat per la Gerència de l’Hospital Universitari “12 de Octubre” a l’Associació de Malalts del Cor Hospital “12 de Octubre”, que la declara AGENTS DE SALUT en virtut de la tasca desenvolupada en este hospital.\n\n![Diploma d’Agents de Salut](/assets/uploads/diploma-agentes-de-salud.jpeg)"
 }

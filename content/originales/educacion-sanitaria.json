@@ -1,5 +1,13 @@
 {
   "titulo": "Educación Sanitaria",
   "texto": "",
-  "imagen": ""
+  "imagen": "",
+  "titulo_ca": "Educació sanitària",
+  "texto_ca": "",
+  "titulo_eu": "Osasun-hezkuntza",
+  "texto_eu": "",
+  "titulo_gl": "Educación sanitaria",
+  "texto_gl": "",
+  "titulo_va": "Educació sanitària",
+  "texto_va": ""
 }

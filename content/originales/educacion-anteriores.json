@@ -1,5 +1,13 @@
 {
   "titulo": "Anteriores",
   "texto": "-Pendiente de recuperar-",
-  "imagen": ""
+  "imagen": "",
+  "titulo_ca": "Anteriors",
+  "texto_ca": "-Pendent de recuperar-",
+  "titulo_eu": "Aurrekoak",
+  "texto_eu": "-Berreskuratzeko-",
+  "titulo_gl": "Anteriores",
+  "texto_gl": "-Pendente de recuperar-",
+  "titulo_va": "Anteriors",
+  "texto_va": "-Pendent de recuperar-"
 }
