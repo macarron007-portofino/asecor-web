@@ -2,7 +2,7 @@
   "nombre": "ASECOR",
   "descripcion": "Asociación de Enfermos del Corazón Hospital 12 de Octubre",
   "descripcion_en": "Association of Heart Patients at Hospital 12 de Octubre",
-  "idioma_en": true,
+  "idioma_en": false,
   "descripcion_ca": "Associació de Malalts del Cor Hospital 12 de Octubre",
   "idioma_ca": true,
   "descripcion_eu": "12 de Octubre Ospitaleko Bihotzeko Gaixoen Elkartea",
